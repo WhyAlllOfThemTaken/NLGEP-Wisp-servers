@@ -1,5 +1,7 @@
 # NLGEP-Wisp-Servers
-Maintained list of working wisp servers:
+** Do NOT abuse the following Wisp Servers, this is a friendly community centered project to help developers with minimal budget for Web+HTML proxies. If any of these providers contact me to say that their wisp servers are getting abused, I will shut this down. If you are the owner of any of these providers, contact me and I will remove your wisp servers.
+
+# Maintained list of working wisp servers:
 
     "wss://definitelyscience.com/wisp/",
     "wss://mages.io/wisp/",

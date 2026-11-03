@@ -1,6 +1,6 @@
 # NLGEP-Wisp-Servers (All Wisp Server Domains have been blocked on the majority of blockers)
 Do NOT abuse the following Wisp Servers, this is a friendly community centered project to help developers experiment with making a prototpye of their Web+HTML proxies before they commit and get their own or use Free Wisp. If any of these providers contact me to say that their wisp servers are getting abused, I will shut this down or take down their Wisp server. If you are the owner of any of these providers, contact me and I will remove your wisp servers and take your wss:// down.
-(wss://wisp.freewisp.org/ can be used freely even in production)
+(wss://wisp.freewisp.org/ can be used freely)
 # Maintained list of working wisp servers (19):
 
     "wss://definitelyscience.com/wisp/",

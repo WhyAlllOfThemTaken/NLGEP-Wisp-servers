@@ -4,21 +4,59 @@ Do NOT abuse the following Wisp Servers, this is a friendly community centered p
 # Maintained list of working wisp servers (19):
 
     "wss://definitelyscience.com/wisp/",
+        // 100% Connecting Percentage
+        // Good Loading Percentage
     "wss://mages.io/wisp/",
+        // 100% Connecting Percentage
+        // Great Loading Percentage
     "wss://lichology.com/wisp/",
+        // 100% Connecting Percentage
+        // Great Loading Percentage
     "wss://motor-cycle-part.org/wisp/",
+        // 100% Connecting Percentage
+        // Great Loading Percentage
     "wss://wisp.terbiumon.top/wisp/",
+        // 100% Connecting Percentage
+        // Unkown Loading Percentage
     "wss://anura.pro/",
+        // 100% Connecting Percentage
+        // Fair Loading Percentage
     "wss://wisp.mercurywork.shop/",
+        // 100% Connecting Percentage
+        // Good Loading Percentage
     "wss://daydreamx.pro/wisp/",
+        // 100% Connecting Percentage
+        // Unknown Loading Percentage
     "wss://gointospace.app/wisp/",
+        // 100% Connecting Percentage
+        // Unknown Loading Percentage
     "wss://truffled.lol/wisp/",
+        // 100% Connecting Percentage
+        // Unknown Loading Percentage
     "wss://wisp.freewisp.org/",
+        // 100% Connecting Percentage
+        // Unknown Loading Percentage
     "wss://turbo.overcookedchicken.org/wisp/",
+        // 100% Connecting Percentage
+        // Unknown Loading Percentage
     "wss://learn.overcookedchicken.org/wisp/",
+        // 100% Connecting Percentage
+        // Unknown Loading Percentage
     "wss://hyprproxy.lrga.space/wisp/",
+        // 100% Connecting Percentage
+        // Unknown Loading Percentage
     "wss://fern.best/wisp/",
+        // 100% Connecting Percentage
+        // Unknown Loading Percentage
     "wss://hurt-agata-liventcord-api-7072e9a6.koyeb.app/",
+        // 100% Connecting Percentage
+        // Unknown Loading Percentage
     "wss://phantom.lol/wisp/",
+        // 100% Connecting Percentage
+        // Unknown Loading Percentage
     "wss://petezahgames.com/wisp/",
+        // 50% Connecting Percentage
+        // Unknown Loading Percentage
     "wss://tungtung.best/wisp/"
+        // 50% Connecting Percentage
+        // Unknown Loading Percentage

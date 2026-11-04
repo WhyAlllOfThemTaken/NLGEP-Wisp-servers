@@ -37,10 +37,10 @@ Do NOT abuse the following Wisp Servers, this is a friendly community centered p
         // 100% Connecting Percentage
         // Unknown Loading Percentage
     "wss://turbo.overcookedchicken.org/wisp/",
-        // 100% Connecting Percentage
+        // 75% Connecting Percentage
         // Unknown Loading Percentage
     "wss://learn.overcookedchicken.org/wisp/",
-        // 100% Connecting Percentage
+        // 75% Connecting Percentage
         // Unknown Loading Percentage
     "wss://hyprproxy.lrga.space/wisp/",
         // 100% Connecting Percentage

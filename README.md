@@ -75,6 +75,7 @@ Do NOT abuse the following Wisp Servers, this is a friendly community centered p
     "wss://shadow.curesoutpost.com/wisp/",
         // 100% Connecting Percentage
         // Unknown Loading Percentage
-    "wss://admin.proxy.hydrovolter.com/scramjet/wisp/"
+    "wss://pgis-wisp.joytree.site/"
         // 100% Connecting Percentage
-        // Unknown Loading Percentage
+        //Unknown Loading Percentage
+

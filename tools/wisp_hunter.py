@@ -300,7 +300,8 @@ CREATE TABLE IF NOT EXISTS asked (key TEXT PRIMARY KEY, at REAL);
 
 
 class Vault:
-    def __init__(self, path):
+    def __init__(self, path, all_paths=False):
+        self.all_paths = all_paths
         self.db = sqlite3.connect(path)
         self.db.executescript(SCHEMA)
         cols = {r[1] for r in self.db.execute("PRAGMA table_info(servers)")}
@@ -366,6 +367,7 @@ class Vault:
             "sites": q("SELECT COUNT(*) FROM sites"),
             "proxy_sites": q("SELECT COUNT(*) FROM sites WHERE is_proxy=1"),
             "servers": q("SELECT COUNT(*) FROM servers"),
+            "hosts_up": len(self.up_hosts()),
             "up": q("SELECT COUNT(*) FROM servers WHERE up=1"),
             "udp": q("SELECT COUNT(*) FROM servers WHERE up=1 AND udp=1"),
             "dns_clean": q("SELECT COUNT(*) FROM servers WHERE up=1 AND dns_clean=1"),
@@ -378,9 +380,15 @@ class Vault:
     def export(self, json_path, txt_path):
         cols = ["url", "version", "buffer", "latency_ms", "tcp", "udp", "dns_clean", "throttled",
                 "speed_mbs", "motd", "source", "last_checked"]
-        rows = [dict(zip(cols, r)) for r in self.db.execute(
-            f"SELECT {','.join(cols)} FROM servers WHERE up=1 "
-            "ORDER BY COALESCE(speed_mbs,0) DESC, latency_ms ASC")]
+        rows, seen = [], set()
+        for r in self.db.execute(f"SELECT {','.join(cols)} FROM servers WHERE up=1 "
+                                 "ORDER BY COALESCE(speed_mbs,0) DESC, latency_ms ASC"):
+            row = dict(zip(cols, r))
+            h = host_of(row["url"])
+            if h in seen and not self.all_paths:     # one URL per server: the fastest path
+                continue
+            seen.add(h)
+            rows.append(row)
         with open(json_path, "w", encoding="utf-8") as f:
             json.dump(rows, f, indent=1)
         with open(txt_path, "w", encoding="utf-8") as f:
@@ -402,7 +410,13 @@ SHARED_APEXES = ("vercel.app", "workers.dev", "pages.dev", "github.io", "onrende
                  "koyeb.app", "netlify.app", "amazonaws.com", "cloudfront.net", "web.app",
                  "firebaseapp.com", "wasmer.app", "railway.app", "up.railway.app", "glitch.me",
                  "replit.app", "repl.co", "herokuapp.com", "deno.dev", "surge.sh", "qzz.io",
-                 "indevs.in", "mydns.se", "ovh.us", "duckdns.org", "trycloudflare.com")
+                 "indevs.in", "mydns.se", "ovh.us", "duckdns.org", "trycloudflare.com", "edgeone.dev",
+                 # free dynamic-DNS / free-subdomain services (thousands of unrelated users)
+                 "ooguy.com", "camdvr.org", "dynu.net", "freeddns.org", "mywire.org", "kozow.com", "theworkpc.com",
+                 "giize.com", "gleeze.com", "accesscam.org", "casacam.net", "ddnsfree.com", "ddnsgeek.com",
+                 "loseyourip.com", "webredirect.org", "no-ip.org", "ddns.net", "hopto.org", "zapto.org",
+                 "sytes.net", "serveftp.com", "servebeer.com", "afraid.org", "mooo.com", "eu.org", "us.kg",
+                 "is-a.dev", "js.org", "pp.ua", "dpdns.org", "nyc.mn", "xx.kg")
 
 GITHUB_REPO_QUERIES = [
     "wisp proxy", "scramjet", "scramjet proxy", "ultraviolet proxy", "interstellar proxy", "epoxy transport",
@@ -431,7 +445,8 @@ SEARCH_QUERIES = [
 
 def apex_of(host):
     parts = host.split(".")
-    if len(parts) >= 3 and len(parts[-1]) == 2 and parts[-2] in ("co", "com", "org", "net", "ac", "gov", "edu"):
+    # 2-letter country TLD with a short category label (co.uk, com.br, inf.br, net.au ...) is a public suffix
+    if len(parts) >= 3 and len(parts[-1]) == 2 and len(parts[-2]) <= 3:
         return ".".join(parts[-3:])
     return ".".join(parts[-2:])
 
@@ -439,7 +454,7 @@ def apex_of(host):
 class Hunter:
     def __init__(self, args):
         self.a = args
-        self.vault = Vault(args.db)
+        self.vault = Vault(args.db, getattr(args, "all_paths", False))
         self.crawl_q = asyncio.Queue(maxsize=100_000)
         self.probe_q = asyncio.Queue(maxsize=100_000)
         self.expand_q = asyncio.Queue()
@@ -594,7 +609,7 @@ class Hunter:
             if "${" not in w and "…" not in w and host_of(w) not in ("host", ""):
                 self.queue_probe(w, f"js:{key}")
                 self.queue_site(f"https://{host_of(w)}/", depth + 1, f"server:{key}")   # server homepages list users
-        if found["proxy"] and not static_host:
+        if found["proxy"] and not static_host and host not in self.vault.up_hosts():
             # paths found in the code first, then paths real servers use
             paths = list(found["paths"])[:8]
             guesses = 0
@@ -800,14 +815,19 @@ class Hunter:
         while True:
             apex = await self.expand_q.get()
             rows = await self.crtsh(session, f"%.{apex}")
-            n = 0
-            for row in rows[:400]:
+            rows.sort(key=lambda x: x.get("entry_timestamp", ""), reverse=True)     # newest first
+            names = []
+            for row in rows:
                 for name in row.get("name_value", "").split("\n"):
                     name = name.strip().lstrip("*.").lower()
-                    if DOMAIN_RE.match(name) and name.endswith(apex):
-                        n += self.queue_site(f"https://{name}/", 1, f"subdomain:{apex}")
+                    if DOMAIN_RE.match(name) and name.endswith(apex) and name not in names:
+                        names.append(name)
+            shared = len(names) > self.a.max_siblings
+            n = sum(self.queue_site(f"https://{name}/", 1, f"subdomain:{apex}")
+                    for name in names[: (self.a.max_siblings // 2 if shared else len(names))])
             if n:
-                print(f"[sub] {apex}: +{n} sibling subdomains")
+                print(f"[sub] {apex}: +{n} sibling subdomains"
+                      + (f" (newest only: {len(names)} total looks like a shared provider)" if shared else ""))
             await asyncio.sleep(6)
 
     async def source_urlscan(self, session):
@@ -928,7 +948,7 @@ class Hunter:
             c = self.counters
             src = " ".join(f"{k}:{v}" for k, v in sorted(self.new_by_source.items(), key=lambda x: -x[1]))
             state = f"idle {int(now - self.idle_since)}s, sources waking soon" if self.idle_since else "working"
-            print(f"\n=== vault: {s['servers']} servers ({s['up']} up, {s['udp']} UDP, {s['dns_clean']} DNS-clean, "
+            print(f"\n=== vault: {s['hosts_up']} servers up ({s['up']} working URLs, {s['udp']} UDP, {s['dns_clean']} DNS-clean, "
                   f"{s['no_throttle']} no-throttle, v2: {s['v2']}, locked: {s['auth']}, top {s['top_speed']} MB/s) | "
                   f"sites {s['sites']} ({s['proxy_sites']} proxy)")
             print(f"    now: {per_h('pages'):.0f} pages/h, {per_h('scripts'):.0f} js/h, {per_h('probes'):.0f} probes/h"
@@ -982,6 +1002,8 @@ def main():
     ap.add_argument("--depth", type=int, default=3, help="snowball hops from proxy sites")
     ap.add_argument("--max-scripts", type=int, default=40, help="JS files fetched per site")
     ap.add_argument("--guess-paths", type=int, default=6, help="common Wisp paths tried on confirmed proxy sites")
+    ap.add_argument("--max-siblings", type=int, default=60,
+                    help="if a domain has more subdomains than this it's treated as shared; only the newest half are crawled")
     ap.add_argument("--bench-mb", type=int, default=0, help="speed test size (0=off, 1 or 10). Uses the server's bandwidth.")
     ap.add_argument("--certstream", action="store_true", help="also read a live CertStream feed")
     ap.add_argument("--certstream-url", default="wss://certstream.calidog.io/")
@@ -1000,10 +1022,11 @@ def main():
     ap.add_argument("--recrawl-every", type=int, default=120, help="max minutes between proxy-site re-crawls")
     ap.add_argument("--stats-every", type=int, default=60, help="seconds between stats/export")
     ap.add_argument("--export-only", action="store_true")
+    ap.add_argument("--all-paths", action="store_true", help="export every working path, not just one URL per server")
     a = ap.parse_args()
 
     if a.export_only:
-        v = Vault(a.db)
+        v = Vault(a.db, a.all_paths)
         print(json.dumps(v.stats(), indent=1))
         print(f"exported {v.export(a.out_json, a.out_txt)} servers")
         return

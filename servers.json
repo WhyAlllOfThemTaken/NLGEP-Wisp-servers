@@ -1,108 +1,239 @@
 {
- "checked_at": "2026-12-03 21:50 UTC",
+ "checked_at": "2026-12-03 22:24 UTC",
  "servers": [
   {
-   "url": "wss://definitelyscience.com/wisp/",
+   "url": "wss://dify.mystudy.lol/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 366,
+   "latency_ms": 491,
    "tcp": 1,
-   "udp": 0,
+   "udp": 1,
    "dns_clean": 1,
    "throttled": 0,
    "error": null,
    "history": [
     1
    ],
-   "last_up": "2026-12-03 21:50"
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://arsenic.smartfoloo.space/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 124,
+   "tcp": 1,
+   "udp": 1,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1,
+    1,
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://tokyo.new-updates.info/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 562,
+   "tcp": 1,
+   "udp": 1,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1,
+    1,
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://olive-fun.com/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 45,
+   "tcp": 1,
+   "udp": 1,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1,
+    1,
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://ao.soccer/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 379,
+   "tcp": 1,
+   "udp": 1,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1,
+    1,
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://endiseducation.org/c30fd5cb2e2c74/",
+   "up": 1,
+   "version": "1",
+   "buffer": 1024,
+   "latency_ms": 45,
+   "tcp": 1,
+   "udp": 0,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1,
+    1,
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://mizumath.com/wispr/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 66,
+   "tcp": 1,
+   "udp": 1,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1,
+    1,
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://mizumath.com/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 66,
+   "tcp": 1,
+   "udp": 1,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1,
+    1,
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://definitelyscience.com/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 119,
+   "tcp": 1,
+   "udp": 0,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1,
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
   },
   {
    "url": "wss://mages.io/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 210,
+   "latency_ms": 565,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
    "throttled": 0,
    "error": null,
    "history": [
+    1,
     1
    ],
-   "last_up": "2026-12-03 21:50"
+   "last_up": "2026-12-03 22:24"
   },
   {
    "url": "wss://lichology.com/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 180,
+   "latency_ms": 115,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
    "throttled": 0,
    "error": null,
    "history": [
+    1,
     1
    ],
-   "last_up": "2026-12-03 21:50"
+   "last_up": "2026-12-03 22:24"
   },
   {
    "url": "wss://motor-cycle-part.org/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 239,
+   "latency_ms": 100,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 0,
    "throttled": 0,
    "error": null,
    "history": [
+    1,
     1
    ],
-   "last_up": "2026-12-03 21:50"
+   "last_up": "2026-12-03 22:24"
   },
   {
    "url": "wss://wisp.terbiumon.top/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 151,
+   "latency_ms": 190,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
    "throttled": 0,
    "error": null,
    "history": [
+    1,
     1
    ],
-   "last_up": "2026-12-03 21:50"
+   "last_up": "2026-12-03 22:24"
   },
   {
    "url": "wss://anura.pro/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 763,
-   "tcp": 1,
-   "udp": 0,
-   "dns_clean": 1,
-   "throttled": 0,
-   "error": null,
-   "history": [
-    1
-   ],
-   "last_up": "2026-12-03 21:50"
-  },
-  {
-   "url": "wss://anura.pro/wisp/",
-   "up": 1,
-   "version": "1",
-   "buffer": 128,
-   "latency_ms": 365,
+   "latency_ms": 559,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -112,14 +243,14 @@
     1,
     1
    ],
-   "last_up": "2026-12-03 21:50"
+   "last_up": "2026-12-03 22:24"
   },
   {
    "url": "wss://wisp.mercurywork.shop/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 323,
+   "latency_ms": 326,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -127,81 +258,305 @@
    "error": null,
    "history": [
     1,
-    1
-   ],
-   "last_up": "2026-12-03 21:50"
-  },
-  {
-   "url": "wss://wisp.mercurywork.shop/wisp/",
-   "up": 1,
-   "version": "1",
-   "buffer": 128,
-   "latency_ms": 322,
-   "tcp": 1,
-   "udp": 1,
-   "dns_clean": 1,
-   "throttled": 0,
-   "error": null,
-   "history": [
     1,
     1
    ],
-   "last_up": "2026-12-03 21:50"
+   "last_up": "2026-12-03 22:24"
   },
   {
    "url": "wss://daydreamx.pro/wisp/",
    "up": 1,
    "version": "1",
-   "buffer": 128,
-   "latency_ms": 216,
+   "buffer": 1024,
+   "latency_ms": 75,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
    "throttled": 0,
    "error": null,
    "history": [
+    1,
     1
    ],
-   "last_up": "2026-12-03 21:50"
+   "last_up": "2026-12-03 22:24"
   },
   {
    "url": "wss://gointospace.app/wisp/",
    "up": 1,
    "version": "1",
-   "buffer": 1024,
-   "latency_ms": 54,
+   "buffer": 128,
+   "latency_ms": 19,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
    "throttled": 0,
    "error": null,
    "history": [
+    1,
     1
    ],
-   "last_up": "2026-12-03 21:50"
+   "last_up": "2026-12-03 22:24"
   },
   {
    "url": "wss://truffled.lol/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 65536,
-   "latency_ms": 62,
+   "latency_ms": 30,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
    "throttled": 0,
    "error": null,
    "history": [
+    1,
     1
    ],
-   "last_up": "2026-12-03 21:50"
+   "last_up": "2026-12-03 22:24"
   },
   {
    "url": "wss://wisp.freewisp.org/",
    "up": 1,
    "version": "1",
    "buffer": 2097152,
-   "latency_ms": 337,
+   "latency_ms": 125,
+   "tcp": 1,
+   "udp": 0,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1,
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://hyprproxy.lrga.space/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 164,
+   "tcp": 1,
+   "udp": 1,
+   "dns_clean": 0,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1,
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://fern.best/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 62,
+   "tcp": 1,
+   "udp": 0,
+   "dns_clean": 0,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1,
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://hurt-agata-liventcord-api-7072e9a6.koyeb.app/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 130,
+   "tcp": 1,
+   "udp": 1,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1,
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://phantom.lol/wisp/",
+   "up": 0,
+   "version": null,
+   "buffer": null,
+   "latency_ms": null,
+   "tcp": null,
+   "udp": null,
+   "dns_clean": null,
+   "throttled": null,
+   "error": "WSServerHandshakeError",
+   "history": [
+    0,
+    0
+   ],
+   "last_up": null
+  },
+  {
+   "url": "wss://lrga.space/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 95,
+   "tcp": 1,
+   "udp": 1,
+   "dns_clean": 0,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1,
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://wisp.webmc.fun/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 391,
+   "tcp": 1,
+   "udp": 1,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1,
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://wisp.webmc.fun/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 214,
+   "tcp": 1,
+   "udp": 1,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1,
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://shadow-3.swanndvr.net/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 96,
+   "tcp": 1,
+   "udp": 0,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1,
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://shadow.curesoutpost.com/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 61,
+   "tcp": 1,
+   "udp": 0,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1,
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://pgis-wisp.joytree.site/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 1474,
+   "tcp": 1,
+   "udp": 1,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1,
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://petezahgames.com/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 265,
+   "tcp": 1,
+   "udp": 1,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1,
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://tungtung.best/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 127,
+   "latency_ms": 227,
+   "tcp": 1,
+   "udp": 0,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1,
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://wisp.baby/",
+   "up": 1,
+   "version": "1",
+   "buffer": 1024,
+   "latency_ms": 19,
+   "tcp": 1,
+   "udp": 1,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://terbiumon.top/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 1048576,
+   "latency_ms": 35,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -210,7 +565,637 @@
    "history": [
     1
    ],
-   "last_up": "2026-12-03 21:50"
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://app-dry-waterfall-5636.fly.dev/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 24,
+   "tcp": 1,
+   "udp": 1,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://superuser-wisp.wasmer.app/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 906,
+   "tcp": 1,
+   "udp": 0,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://bare-server.fly.dev/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 40,
+   "tcp": 1,
+   "udp": 0,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://lunaron.top/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 37,
+   "tcp": 1,
+   "udp": 0,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://myproxy-zeta.vercel.app/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 127,
+   "latency_ms": 103,
+   "tcp": 1,
+   "udp": 0,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://inkmath.adijaya.id/wisp/",
+   "up": 0,
+   "version": null,
+   "buffer": null,
+   "latency_ms": null,
+   "tcp": null,
+   "udp": null,
+   "dns_clean": null,
+   "throttled": null,
+   "error": "WSServerHandshakeError",
+   "history": [
+    0
+   ],
+   "last_up": null
+  },
+  {
+   "url": "wss://wisp.zaka.qzz.io/wisp/",
+   "up": 0,
+   "version": null,
+   "buffer": null,
+   "latency_ms": null,
+   "tcp": null,
+   "udp": null,
+   "dns_clean": null,
+   "throttled": null,
+   "error": "WSServerHandshakeError",
+   "history": [
+    0
+   ],
+   "last_up": null
+  },
+  {
+   "url": "wss://linuxontab-net.fly.dev/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 1048576,
+   "latency_ms": 89,
+   "tcp": 1,
+   "udp": 1,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://216.128.143.160/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 101,
+   "tcp": 1,
+   "udp": 1,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://bubberwisp.wasmer.app/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 993,
+   "tcp": 1,
+   "udp": 0,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://55gms.com/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 438,
+   "tcp": 1,
+   "udp": 0,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://tinf0il.site/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 30,
+   "tcp": 1,
+   "udp": 1,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://t9os.space/wisp-vps/",
+   "up": 0,
+   "version": null,
+   "buffer": null,
+   "latency_ms": null,
+   "tcp": null,
+   "udp": null,
+   "dns_clean": null,
+   "throttled": null,
+   "error": "ClientConnectorDNSError",
+   "history": [
+    0
+   ],
+   "last_up": null
+  },
+  {
+   "url": "wss://garbsoftball.com/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 65536,
+   "latency_ms": 147,
+   "tcp": 1,
+   "udp": 0,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://holywisp.fracit.al/",
+   "up": 1,
+   "version": "1",
+   "buffer": 1024,
+   "latency_ms": 98,
+   "tcp": 1,
+   "udp": 1,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1,
+    1,
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://t9os.space/wisp-mullvad/",
+   "up": 0,
+   "version": null,
+   "buffer": null,
+   "latency_ms": null,
+   "tcp": null,
+   "udp": null,
+   "dns_clean": null,
+   "throttled": null,
+   "error": "ClientConnectorDNSError",
+   "history": [
+    0
+   ],
+   "last_up": null
+  },
+  {
+   "url": "wss://dev.ada-access.co.uk/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 127,
+   "latency_ms": 4212,
+   "tcp": 1,
+   "udp": 0,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://vela-wisp.onrender.com/",
+   "up": 1,
+   "version": "1",
+   "buffer": 127,
+   "latency_ms": 278,
+   "tcp": 1,
+   "udp": 0,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://explorer.athom.lol/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 312,
+   "tcp": 1,
+   "udp": 1,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://bestspark.org/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 253,
+   "tcp": 1,
+   "udp": 0,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://luna.loan/wisp/",
+   "up": 0,
+   "version": null,
+   "buffer": null,
+   "latency_ms": null,
+   "tcp": null,
+   "udp": null,
+   "dns_clean": null,
+   "throttled": null,
+   "error": "ConnectionTimeoutError",
+   "history": [
+    0
+   ],
+   "last_up": null
+  },
+  {
+   "url": "wss://wisp.chedar.dev/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 294,
+   "tcp": 1,
+   "udp": 1,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://shasta-dtg.pages.dev/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 368,
+   "tcp": 1,
+   "udp": 0,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://prox.t4ctica1yt.workers.dev/wisp/",
+   "up": 0,
+   "version": null,
+   "buffer": null,
+   "latency_ms": null,
+   "tcp": null,
+   "udp": null,
+   "dns_clean": null,
+   "throttled": null,
+   "error": "WSServerHandshakeError",
+   "history": [
+    0
+   ],
+   "last_up": null
+  },
+  {
+   "url": "wss://phonehome.ws4k.net/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 108,
+   "tcp": 1,
+   "udp": 1,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://edushasta.lol/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 446,
+   "tcp": 1,
+   "udp": 0,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://shasta-lite.vercel.app/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 489,
+   "tcp": 1,
+   "udp": 0,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://browserjs-production.up.railway.app/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 700,
+   "tcp": 1,
+   "udp": 1,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://api.zaka13.com/api/",
+   "up": 0,
+   "version": null,
+   "buffer": null,
+   "latency_ms": null,
+   "tcp": null,
+   "udp": null,
+   "dns_clean": null,
+   "throttled": null,
+   "error": "WSServerHandshakeError",
+   "history": [
+    0
+   ],
+   "last_up": null
+  },
+  {
+   "url": "wss://casadipizzagallowayohio.com/api/",
+   "up": 0,
+   "version": null,
+   "buffer": null,
+   "latency_ms": null,
+   "tcp": null,
+   "udp": null,
+   "dns_clean": null,
+   "throttled": null,
+   "error": "WSServerHandshakeError",
+   "history": [
+    0
+   ],
+   "last_up": null
+  },
+  {
+   "url": "wss://zakaon.top/api/",
+   "up": 0,
+   "version": null,
+   "buffer": null,
+   "latency_ms": null,
+   "tcp": null,
+   "udp": null,
+   "dns_clean": null,
+   "throttled": null,
+   "error": "WSServerHandshakeError",
+   "history": [
+    0
+   ],
+   "last_up": null
+  },
+  {
+   "url": "wss://itcode.vip/api/",
+   "up": 0,
+   "version": null,
+   "buffer": null,
+   "latency_ms": null,
+   "tcp": null,
+   "udp": null,
+   "dns_clean": null,
+   "throttled": null,
+   "error": "WSServerHandshakeError",
+   "history": [
+    0
+   ],
+   "last_up": null
+  },
+  {
+   "url": "wss://itcode.fyi/api/",
+   "up": 0,
+   "version": null,
+   "buffer": null,
+   "latency_ms": null,
+   "tcp": null,
+   "udp": null,
+   "dns_clean": null,
+   "throttled": null,
+   "error": "WSServerHandshakeError",
+   "history": [
+    0
+   ],
+   "last_up": null
+  },
+  {
+   "url": "wss://zaka.indevs.in/api/",
+   "up": 0,
+   "version": null,
+   "buffer": null,
+   "latency_ms": null,
+   "tcp": null,
+   "udp": null,
+   "dns_clean": null,
+   "throttled": null,
+   "error": "WSServerHandshakeError",
+   "history": [
+    0
+   ],
+   "last_up": null
+  },
+  {
+   "url": "wss://elkamisd.online/api/",
+   "up": 0,
+   "version": null,
+   "buffer": null,
+   "latency_ms": null,
+   "tcp": null,
+   "udp": null,
+   "dns_clean": null,
+   "throttled": null,
+   "error": "WSServerHandshakeError",
+   "history": [
+    0
+   ],
+   "last_up": null
+  },
+  {
+   "url": "wss://vps-048449e5.vps.ovh.us/api/",
+   "up": 0,
+   "version": null,
+   "buffer": null,
+   "latency_ms": null,
+   "tcp": null,
+   "udp": null,
+   "dns_clean": null,
+   "throttled": null,
+   "error": "WSServerHandshakeError",
+   "history": [
+    0
+   ],
+   "last_up": null
+  },
+  {
+   "url": "wss://zk.mydns.se/api/",
+   "up": 0,
+   "version": null,
+   "buffer": null,
+   "latency_ms": null,
+   "tcp": null,
+   "udp": null,
+   "dns_clean": null,
+   "throttled": null,
+   "error": "WSServerHandshakeError",
+   "history": [
+    0
+   ],
+   "last_up": null
+  },
+  {
+   "url": "wss://anura.pro/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 510,
+   "tcp": 1,
+   "udp": 0,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1,
+    1,
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://wisp.mercurywork.shop/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 576,
+   "tcp": 1,
+   "udp": 1,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1,
+    1,
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
   },
   {
    "url": "wss://turbo.overcookedchicken.org/wisp/",
@@ -224,6 +1209,7 @@
    "throttled": null,
    "error": "WSServerHandshakeError",
    "history": [
+    0,
     0
    ],
    "last_up": null
@@ -240,224 +1226,34 @@
    "throttled": null,
    "error": "WSServerHandshakeError",
    "history": [
+    0,
     0
    ],
    "last_up": null
-  },
-  {
-   "url": "wss://hyprproxy.lrga.space/wisp/",
-   "up": 1,
-   "version": "1",
-   "buffer": 128,
-   "latency_ms": 498,
-   "tcp": 1,
-   "udp": 1,
-   "dns_clean": 0,
-   "throttled": 0,
-   "error": null,
-   "history": [
-    1
-   ],
-   "last_up": "2026-12-03 21:50"
-  },
-  {
-   "url": "wss://fern.best/wisp/",
-   "up": 1,
-   "version": "1",
-   "buffer": 128,
-   "latency_ms": 111,
-   "tcp": 1,
-   "udp": 0,
-   "dns_clean": 0,
-   "throttled": 0,
-   "error": null,
-   "history": [
-    1
-   ],
-   "last_up": "2026-12-03 21:50"
-  },
-  {
-   "url": "wss://hurt-agata-liventcord-api-7072e9a6.koyeb.app/",
-   "up": 1,
-   "version": "1",
-   "buffer": 128,
-   "latency_ms": 166,
-   "tcp": 1,
-   "udp": 1,
-   "dns_clean": 1,
-   "throttled": 0,
-   "error": null,
-   "history": [
-    1
-   ],
-   "last_up": "2026-12-03 21:50"
-  },
-  {
-   "url": "wss://phantom.lol/wisp/",
-   "up": 0,
-   "version": null,
-   "buffer": null,
-   "latency_ms": null,
-   "tcp": null,
-   "udp": null,
-   "dns_clean": null,
-   "throttled": null,
-   "error": "WSServerHandshakeError",
-   "history": [
-    0
-   ],
-   "last_up": null
-  },
-  {
-   "url": "wss://petezahgames.com/wisp/",
-   "up": 1,
-   "version": "1",
-   "buffer": 128,
-   "latency_ms": 602,
-   "tcp": 1,
-   "udp": 1,
-   "dns_clean": 1,
-   "throttled": 0,
-   "error": null,
-   "history": [
-    1
-   ],
-   "last_up": "2026-12-03 21:50"
-  },
-  {
-   "url": "wss://lrga.space/wisp/",
-   "up": 1,
-   "version": "1",
-   "buffer": 128,
-   "latency_ms": 383,
-   "tcp": 1,
-   "udp": 1,
-   "dns_clean": 0,
-   "throttled": 0,
-   "error": null,
-   "history": [
-    1
-   ],
-   "last_up": "2026-12-03 21:50"
-  },
-  {
-   "url": "wss://wisp.webmc.fun/wisp/",
-   "up": 1,
-   "version": "1",
-   "buffer": 128,
-   "latency_ms": 622,
-   "tcp": 1,
-   "udp": 1,
-   "dns_clean": 1,
-   "throttled": 0,
-   "error": null,
-   "history": [
-    1
-   ],
-   "last_up": "2026-12-03 21:50"
-  },
-  {
-   "url": "wss://wisp.webmc.fun/",
-   "up": 1,
-   "version": "1",
-   "buffer": 128,
-   "latency_ms": 165,
-   "tcp": 1,
-   "udp": 1,
-   "dns_clean": 1,
-   "throttled": 0,
-   "error": null,
-   "history": [
-    1
-   ],
-   "last_up": "2026-12-03 21:50"
-  },
-  {
-   "url": "wss://shadow-3.swanndvr.net/wisp/",
-   "up": 1,
-   "version": "1",
-   "buffer": 128,
-   "latency_ms": 224,
-   "tcp": 1,
-   "udp": 0,
-   "dns_clean": 1,
-   "throttled": 0,
-   "error": null,
-   "history": [
-    1
-   ],
-   "last_up": "2026-12-03 21:50"
-  },
-  {
-   "url": "wss://shadow.curesoutpost.com/wisp/",
-   "up": 1,
-   "version": "1",
-   "buffer": 128,
-   "latency_ms": 139,
-   "tcp": 1,
-   "udp": 0,
-   "dns_clean": 1,
-   "throttled": 0,
-   "error": null,
-   "history": [
-    1
-   ],
-   "last_up": "2026-12-03 21:50"
-  },
-  {
-   "url": "wss://tungtung.best/wisp/",
-   "up": 1,
-   "version": "1",
-   "buffer": 127,
-   "latency_ms": 408,
-   "tcp": 1,
-   "udp": 0,
-   "dns_clean": 1,
-   "throttled": 0,
-   "error": null,
-   "history": [
-    1
-   ],
-   "last_up": "2026-12-03 21:50"
   },
   {
    "url": "wss://admin.proxy.hydrovolter.com/scramjet/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 127,
-   "latency_ms": 151,
+   "latency_ms": 110,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
    "throttled": 0,
    "error": null,
    "history": [
+    1,
     1
    ],
-   "last_up": "2026-12-03 21:50"
-  },
-  {
-   "url": "wss://pgis-wisp.joytree.site/",
-   "up": 1,
-   "version": "1",
-   "buffer": 128,
-   "latency_ms": 810,
-   "tcp": 1,
-   "udp": 1,
-   "dns_clean": 1,
-   "throttled": 0,
-   "error": null,
-   "history": [
-    1
-   ],
-   "last_up": "2026-12-03 21:50"
+   "last_up": "2026-12-03 22:24"
   },
   {
    "url": "wss://pgis-wisp.joytree.site/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 499,
+   "latency_ms": 327,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -465,152 +1261,17 @@
    "error": null,
    "history": [
     1,
-    1
-   ],
-   "last_up": "2026-12-03 21:50"
-  },
-  {
-   "url": "wss://holywisp.fracit.al/",
-   "up": 1,
-   "version": "1",
-   "buffer": 1024,
-   "latency_ms": 5109,
-   "tcp": 1,
-   "udp": 1,
-   "dns_clean": 1,
-   "throttled": 0,
-   "error": null,
-   "history": [
     1,
     1
    ],
-   "last_up": "2026-12-03 21:50"
-  },
-  {
-   "url": "wss://olive-fun.com/wisp/",
-   "up": 1,
-   "version": "1",
-   "buffer": 128,
-   "latency_ms": 75,
-   "tcp": 1,
-   "udp": 1,
-   "dns_clean": 1,
-   "throttled": 0,
-   "error": null,
-   "history": [
-    1,
-    1
-   ],
-   "last_up": "2026-12-03 21:50"
-  },
-  {
-   "url": "wss://ao.soccer/wisp/",
-   "up": 1,
-   "version": "1",
-   "buffer": 128,
-   "latency_ms": 533,
-   "tcp": 1,
-   "udp": 1,
-   "dns_clean": 1,
-   "throttled": 0,
-   "error": null,
-   "history": [
-    1,
-    1
-   ],
-   "last_up": "2026-12-03 21:50"
-  },
-  {
-   "url": "wss://arsenic.smartfoloo.space/wisp/",
-   "up": 1,
-   "version": "1",
-   "buffer": 128,
-   "latency_ms": 131,
-   "tcp": 1,
-   "udp": 1,
-   "dns_clean": 1,
-   "throttled": 0,
-   "error": null,
-   "history": [
-    1,
-    1
-   ],
-   "last_up": "2026-12-03 21:50"
-  },
-  {
-   "url": "wss://tokyo.new-updates.info/wisp/",
-   "up": 1,
-   "version": "1",
-   "buffer": 128,
-   "latency_ms": 626,
-   "tcp": 1,
-   "udp": 1,
-   "dns_clean": 1,
-   "throttled": 0,
-   "error": null,
-   "history": [
-    1,
-    1
-   ],
-   "last_up": "2026-12-03 21:50"
-  },
-  {
-   "url": "wss://endiseducation.org/c30fd5cb2e2c74/",
-   "up": 1,
-   "version": "1",
-   "buffer": 1024,
-   "latency_ms": 150,
-   "tcp": 1,
-   "udp": 0,
-   "dns_clean": 1,
-   "throttled": 0,
-   "error": null,
-   "history": [
-    1,
-    1
-   ],
-   "last_up": "2026-12-03 21:50"
-  },
-  {
-   "url": "wss://mizumath.com/wispr/",
-   "up": 1,
-   "version": "1",
-   "buffer": 128,
-   "latency_ms": 106,
-   "tcp": 1,
-   "udp": 1,
-   "dns_clean": 0,
-   "throttled": 0,
-   "error": null,
-   "history": [
-    1,
-    1
-   ],
-   "last_up": "2026-12-03 21:50"
-  },
-  {
-   "url": "wss://mizumath.com/wisp/",
-   "up": 1,
-   "version": "1",
-   "buffer": 128,
-   "latency_ms": 77,
-   "tcp": 1,
-   "udp": 1,
-   "dns_clean": 0,
-   "throttled": 0,
-   "error": null,
-   "history": [
-    1,
-    1
-   ],
-   "last_up": "2026-12-03 21:50"
+   "last_up": "2026-12-03 22:24"
   },
   {
    "url": "wss://mizumath.com/warp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 25,
+   "latency_ms": 14,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 0,
@@ -618,16 +1279,17 @@
    "error": null,
    "history": [
     1,
+    1,
     1
    ],
-   "last_up": "2026-12-03 21:50"
+   "last_up": "2026-12-03 22:24"
   },
   {
    "url": "wss://redproxy.org/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 512,
-   "latency_ms": 321,
+   "latency_ms": 129,
    "tcp": 0,
    "udp": 0,
    "dns_clean": 1,
@@ -635,16 +1297,17 @@
    "error": null,
    "history": [
     1,
+    1,
     1
    ],
-   "last_up": "2026-12-03 21:50"
+   "last_up": "2026-12-03 22:24"
   },
   {
    "url": "wss://bananadogstore.com/socket/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 517,
+   "latency_ms": 351,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 0,
@@ -652,16 +1315,17 @@
    "error": null,
    "history": [
     1,
+    1,
     1
    ],
-   "last_up": "2026-12-03 21:50"
+   "last_up": "2026-12-03 22:24"
   },
   {
    "url": "wss://aplusmartialarts-templehills.com/socket/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 160,
+   "latency_ms": 137,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 0,
@@ -669,16 +1333,17 @@
    "error": null,
    "history": [
     1,
+    1,
     1
    ],
-   "last_up": "2026-12-03 21:50"
+   "last_up": "2026-12-03 22:24"
   },
   {
    "url": "wss://restorecounselingcenter.org/socket/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 275,
+   "latency_ms": 106,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 0,
@@ -686,16 +1351,17 @@
    "error": null,
    "history": [
     1,
+    1,
     1
    ],
-   "last_up": "2026-12-03 21:50"
+   "last_up": "2026-12-03 22:24"
   },
   {
    "url": "wss://learn.southpadreislandkiteboarding.com/wi/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 340,
+   "latency_ms": 218,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -703,16 +1369,17 @@
    "error": null,
    "history": [
     1,
+    1,
     1
    ],
-   "last_up": "2026-12-03 21:50"
+   "last_up": "2026-12-03 22:24"
   },
   {
    "url": "wss://shop.kristenblackburnvolleyballcamps.com/wi/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 712,
+   "latency_ms": 186,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -720,16 +1387,17 @@
    "error": null,
    "history": [
     1,
+    1,
     1
    ],
-   "last_up": "2026-12-03 21:50"
+   "last_up": "2026-12-03 22:24"
   },
   {
    "url": "wss://girlspreples.org/wi/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 446,
+   "latency_ms": 276,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -737,16 +1405,17 @@
    "error": null,
    "history": [
     1,
+    1,
     1
    ],
-   "last_up": "2026-12-03 21:50"
+   "last_up": "2026-12-03 22:24"
   },
   {
    "url": "wss://api.scvmath.org/wi/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 675,
+   "latency_ms": 261,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -754,16 +1423,17 @@
    "error": null,
    "history": [
     1,
+    1,
     1
    ],
-   "last_up": "2026-12-03 21:50"
+   "last_up": "2026-12-03 22:24"
   },
   {
    "url": "wss://boxcasa.net/wi/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 337,
+   "latency_ms": 341,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -771,9 +1441,362 @@
    "error": null,
    "history": [
     1,
+    1,
     1
    ],
-   "last_up": "2026-12-03 21:50"
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://phosphur.etcherfx.dev/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 456,
+   "tcp": 1,
+   "udp": 1,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://actingoutdoor.com/socket/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 361,
+   "tcp": 1,
+   "udp": 0,
+   "dns_clean": 0,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://northstar-proxy.vercel.app/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 58,
+   "tcp": 0,
+   "udp": 0,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://scramjet-template.vercel.app/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 74,
+   "tcp": 0,
+   "udp": 0,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://studyworkandmore.uk/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 299,
+   "tcp": 1,
+   "udp": 1,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://invisiproxy.com/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 260,
+   "tcp": 1,
+   "udp": 0,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://holyunblocker.org/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 317,
+   "tcp": 1,
+   "udp": 0,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://wisp.hiwa1do.workers.dev/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 125,
+   "tcp": 0,
+   "udp": 0,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://hf5948e.eclipsecastello.net/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 71,
+   "tcp": 1,
+   "udp": 1,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://whatthesigmund.govt.hu/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 74,
+   "tcp": 1,
+   "udp": 1,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://h6b9916.crazyboulder.org/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 82,
+   "tcp": 1,
+   "udp": 1,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://cdn.dbihm.com/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 216,
+   "tcp": 1,
+   "udp": 1,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://cdn.xn--4k0b710b2to.xyz/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 122,
+   "tcp": 1,
+   "udp": 1,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://nathanshadow.govt.hu/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 256,
+   "tcp": 1,
+   "udp": 0,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://hf37beb.gsemma.com/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 82,
+   "tcp": 1,
+   "udp": 1,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://h9bd871.govt.hu/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 45,
+   "tcp": 1,
+   "udp": 1,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://solra.govt.hu/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 58,
+   "tcp": 1,
+   "udp": 1,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://auroa.govt.hu/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 360,
+   "tcp": 1,
+   "udp": 1,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://styhb.govt.hu/sync/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 410,
+   "tcp": 1,
+   "udp": 1,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://nativegames.net/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 232,
+   "tcp": 1,
+   "udp": 0,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://civil.quartinal.me/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 370,
+   "tcp": 1,
+   "udp": 1,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
+  },
+  {
+   "url": "wss://classroom.the-game-vault.men/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 158,
+   "tcp": 1,
+   "udp": 0,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1
+   ],
+   "last_up": "2026-12-03 22:24"
   }
  ]
 }

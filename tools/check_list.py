@@ -65,7 +65,7 @@ async def check_all(urls):
             async with sem:
                 r = {}
                 for _ in range(ATTEMPTS):
-                    r = await check_server(session, u, timeout=10, site=SITE or None)
+                    r = await check_server(session, u, timeout=10, site=SITE or None, expect=SITE_EXPECT)
                     if r.get("up"):
                         break
                     await asyncio.sleep(2)
@@ -77,9 +77,8 @@ def site_result(r):
     st = r.get("site")
     if not st:
         return None
-    ok = bool(st.get("ok")) and SITE_EXPECT in ((st.get("title") or "") + " " + SITE).lower()
-    return {"site": SITE, "ok": int(ok), "code": st.get("code"), "ms": st.get("ms"),
-            "title": st.get("title"), "error": None if ok else (st.get("error") or "wrong page")}
+    return {"site": SITE, "ok": int(st.get("ok") or 0), "code": st.get("code"), "ms": st.get("ms"),
+            "title": st.get("title"), "error": st.get("error")}
 
 
 def yes(v):

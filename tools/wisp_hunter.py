@@ -238,10 +238,12 @@ class WispConn:
                 pass
 
 
-async def site_test(conn, site, timeout=15):
-    """Load https://<site>/ through the tunnel and check it's the real page. Returns a small dict."""
+async def site_test(conn, site, timeout=15, expect=None):
+    """Load https://<site>/ through the tunnel and check it's the real page (its HTML must contain
+    `expect`, default: the site's first name label, e.g. 'cuberealm'). Returns a small dict."""
     site = site.strip().removeprefix("https://").removeprefix("http://").strip("/")
     host, _, path = site.partition("/")
+    expect = (expect or host.split(".")[0]).lower().encode()
     path = "/" + path
     for _ in range(3):                                    # follow up to 2 redirects on the same scheme
         code, body, err, el = await conn.https_get(host, path, timeout)
@@ -257,12 +259,14 @@ async def site_test(conn, site, timeout=15):
     title = re.search(rb"<title[^>]*>(.*?)</title>", html, re.I | re.S)
     title = title.group(1).decode("utf-8", "replace").strip()[:80] if title else None
     blocked = bool(re.search(rb"blocked|access denied|forbidden|not allowed|filtered", html[:5000], re.I)) and code != 200
-    ok = code == 200 and len(html) > 500 and not blocked
+    real = expect in html.lower()
+    ok = code == 200 and len(html) > 500 and not blocked and real
     return {"ok": int(ok), "code": code, "ms": int(el * 1000), "bytes": len(html), "title": title,
-            "error": err or (None if ok else ("blocked page" if blocked else f"HTTP {code}" if code else "no response"))}
+            "error": err or (None if ok else ("blocked page" if blocked else f"HTTP {code}" if code and code != 200
+                                              else "wrong page (filtered?)" if code == 200 else "no response"))}
 
 
-async def check_server(session, url, bench_mb=0, timeout=8, site=None):
+async def check_server(session, url, bench_mb=0, timeout=8, site=None, expect=None):
     r = {"url": url, "up": 0}
     try:
         t0 = time.monotonic()
@@ -297,7 +301,7 @@ async def check_server(session, url, bench_mb=0, timeout=8, site=None):
                 reasons.append(why)
 
             if site:
-                r["site"] = await site_test(c, site, timeout=max(timeout, 15))
+                r["site"] = await site_test(c, site, timeout=max(timeout, 15), expect=expect)
 
             r["throttled"] = int("throttled" in reasons)
     except PermissionError as e:

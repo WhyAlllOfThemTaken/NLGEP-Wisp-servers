@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """
-check_list.py - re-test every server in wss.txt and publish the results.
+check_list.py - re-test every server in wispserverlist.txt and publish the results.
 
 Writes:
   servers.json   full results for every server (status, latency, buffer, TCP/UDP/DNS-clean, uptime history)
   alive.txt      just the working URLs, fastest first (one per line, easy to fetch from a proxy)
   README.md      rewrites the table between <!-- SERVERS:START --> and <!-- SERVERS:END -->
 
-wss.txt itself is never changed: servers that go down stay listed and show as down,
+The server list itself is never changed: servers that go down stay listed and show as down,
 so a temporary outage doesn't drop them. Remove dead ones by hand.
 
 Usage (from the repo root):
@@ -26,7 +26,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from wisp_hunter import check_server  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-WSS_TXT = os.path.join(ROOT, "wss.txt")
+# the server list: wispserverlist.txt (plain, one per line), or the older wss.txt
+WSS_TXT = next((os.path.join(ROOT, f) for f in ("wispserverlist.txt", "wss.txt")
+                if os.path.exists(os.path.join(ROOT, f))), os.path.join(ROOT, "wispserverlist.txt"))
 JSON_OUT = os.path.join(ROOT, "servers.json")
 ALIVE_OUT = os.path.join(ROOT, "alive.txt")
 README = os.path.join(ROOT, "README.md")

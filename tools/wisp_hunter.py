@@ -24,7 +24,7 @@ latency, TCP, UDP, DNS-clean, throttled, optional speed test.
 
 Usage
   pip install aiohttp
-  python wisp_hunter.py --seeds seeds.txt ../wss.txt --feeds feeds.txt
+  python wisp_hunter.py --seeds seeds.txt ../wispserverlist.txt --feeds feeds.txt
   GITHUB_TOKEN=ghp_xxx URLSCAN_API_KEY=xxx BRAVE_API_KEY=xxx python wisp_hunter.py ...
   python wisp_hunter.py --export-only
 """
@@ -887,7 +887,7 @@ class Hunter:
             with open(path, encoding="utf-8") as f:
                 for l in f:
                     l = l.strip().rstrip(",").strip().strip("\"'")   # also accepts wss.txt's  "wss://...",  format
-                    if not l or l.startswith(("#", "//")):
+                    if not l or l.startswith(("#", "//")) or " " in l or l.endswith(":"):   # comments, headings
                         continue
                     if l.startswith(("ws://", "wss://")):
                         self.queue_probe(l, "seed", force=True)

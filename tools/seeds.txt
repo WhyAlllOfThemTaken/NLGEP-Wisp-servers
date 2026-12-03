@@ -1,5 +1,5 @@
 # Starting points for wisp_hunter.py. Sites get crawled; wss:// lines get probed directly.
-# Tip: also pass the repo list:  python wisp_hunter.py --seeds seeds.txt ../wss.txt --feeds feeds.txt
+# Tip: also pass the repo list:  python wisp_hunter.py --seeds seeds.txt ../wispserverlist.txt --feeds feeds.txt
 # Proxy sites
 https://arsenic.smartfoloo.space
 https://nocturne.lol

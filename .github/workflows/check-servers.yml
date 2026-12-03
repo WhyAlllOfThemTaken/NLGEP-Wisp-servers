@@ -6,6 +6,7 @@ on:
   workflow_dispatch:          # "Run workflow" button in the Actions tab
   push:
     paths:
+      - wispserverlist.txt
       - wss.txt
 
 permissions:
@@ -29,7 +30,7 @@ jobs:
       - name: Install dependency
         run: pip install aiohttp
 
-      - name: Test every server in wss.txt
+      - name: Test every server in the list
         run: python tools/check_list.py
 
       - name: Commit results

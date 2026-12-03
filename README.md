@@ -31,7 +31,7 @@ There are three files you can load straight from GitHub:
 |---|---|---|
 | `alive.txt` | Only working servers, fastest first, one per line | `https://raw.githubusercontent.com/WhyAlllOfThemTaken/NLGEP-Wisp-servers/main/alive.txt` |
 | `servers.json` | Every server with status, latency, UDP / DNS-clean results and 7-day uptime | `https://raw.githubusercontent.com/WhyAlllOfThemTaken/NLGEP-Wisp-servers/main/servers.json` |
-| `wss.txt` | The full list (working or not), in quoted `"wss://...",` format | `https://raw.githubusercontent.com/WhyAlllOfThemTaken/NLGEP-Wisp-servers/main/wss.txt` |
+| `wispserverlist.txt` | The full list (working or not), one per line | `https://raw.githubusercontent.com/WhyAlllOfThemTaken/NLGEP-Wisp-servers/main/wispserverlist.txt` |
 
 ### Pick a working server automatically (JavaScript)
 
@@ -186,7 +186,7 @@ Real proxy sites hide their servers. The hunter handles every trick found so far
    If you get an `externally-managed-environment` error, use `python3 -m pip install --user --break-system-packages aiohttp` instead.
 6. Run it:
    ```
-   python3 wisp_hunter.py --seeds seeds.txt ../wss.txt --feeds feeds.txt
+   python3 wisp_hunter.py --seeds seeds.txt ../wispserverlist.txt --feeds feeds.txt
    ```
    To keep your Mac from sleeping while it runs, put `caffeinate -i ` in front of that command.
 
@@ -198,7 +198,7 @@ Real proxy sites hide their servers. The hunter handles every trick found so far
 4. Run:
    ```
    pip install aiohttp
-   python wisp_hunter.py --seeds seeds.txt ../wss.txt --feeds feeds.txt
+   python wisp_hunter.py --seeds seeds.txt ../wispserverlist.txt --feeds feeds.txt
    ```
 
 ### What you'll see
@@ -250,7 +250,7 @@ Real proxy sites hide their servers. The hunter handles every trick found so far
 
 ## Re-check the list
 
-`tools/check_list.py` re-tests every server in `wss.txt` and rewrites `servers.json`, `alive.txt` and the status table above. The GitHub Action runs it every 6 hours, whenever `wss.txt` changes, and when you click **Actions → Check Wisp servers → Run workflow**.
+`tools/check_list.py` re-tests every server in `wispserverlist.txt` and rewrites `servers.json`, `alive.txt` and the status table above. The GitHub Action runs it every 6 hours, whenever `wispserverlist.txt` changes, and when you click **Actions → Check Wisp servers → Run workflow**.
 
 To run it yourself, from the repo folder:
 ```
@@ -258,7 +258,7 @@ pip install aiohttp
 python tools/check_list.py
 ```
 
-**Adding servers:** add a line to `wss.txt` in the same format (`    "wss://example.com/wisp/",`). The Action tests it automatically. `wss.txt` is never changed by the bot. Servers that go down stay listed and show as 🔴, so remove them by hand once they've been down for a while.
+**Adding servers:** add a line to `wispserverlist.txt` (just the `wss://…/` URL). The Action tests it automatically. The list is never changed by the bot. Servers that go down stay listed and show as 🔴, so remove them by hand once they've been down for a while.
 
 ---
 
@@ -291,11 +291,11 @@ The most reliable option, and the one that doesn't cost anyone else bandwidth:
 ## Files in this repo
 
 ```
-wss.txt                         the full server list (edit this to add or remove servers)
+wispserverlist.txt              the full server list (edit this to add or remove servers)
 alive.txt                       working servers only, fastest first (auto-generated)
 servers.json                    full test results and uptime history (auto-generated)
 tools/wisp_hunter.py            discovery pipeline
-tools/check_list.py             re-tests wss.txt and updates the files above
+tools/check_list.py             re-tests wispserverlist.txt and updates the files above
 tools/seeds.txt                 starting sites for the hunter
 tools/feeds.txt                 pages the hunter re-reads every 30 minutes
 .github/workflows/check-servers.yml   runs check_list.py every 6 hours

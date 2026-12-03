@@ -301,7 +301,11 @@ async def check_server(session, url, bench_mb=0, timeout=8, site=None, expect=No
                 reasons.append(why)
 
             if site:
-                r["site"] = await site_test(c, site, timeout=max(timeout, 15), expect=expect)
+                try:
+                    r["site"] = await site_test(c, site, timeout=max(timeout, 15), expect=expect)
+                except Exception as e:                   # never let the site test hide the server result
+                    r["site"] = {"ok": 0, "code": None, "ms": None, "bytes": 0, "title": None,
+                                 "error": f"{type(e).__name__}: {e}"[:80]}
 
             r["throttled"] = int("throttled" in reasons)
     except PermissionError as e:

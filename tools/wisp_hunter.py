@@ -1,34 +1,32 @@
 #!/usr/bin/env python3
 """
-wisp_hunter.py - continuous Wisp server discovery pipeline.
+wisp_hunter.py v2 - continuous Wisp server discovery pipeline.
 
 Sources  ->  crawl queue  ->  extract (HTML + JS + decoded blobs)  ->  probe queue  ->  feature tests  ->  vault (SQLite)
    ^                                   |
-   +---------- snowball: links, iframes, partner pages, decoded hostnames from proxy sites
+   +---- snowball: links, iframes, partner pages, server homepages, sibling subdomains, decoded hostnames
 
-Sources
-  * GitHub repo search (homepages) and code search (needs GITHUB_TOKEN)
+Sources (each wakes up early whenever the pipeline runs dry, so it never sits idle)
+  * GitHub: repo search (rotating sort orders + recently created), topics, forks of popular proxy
+    projects (deployed copies), GitHub Pages sites, code search for wss:// URLs (needs GITHUB_TOKEN)
+  * urlscan.io: pages that connected to known Wisp servers, and pages with /wisp/ WebSockets
   * Web search: DuckDuckGo (no key) and Brave (BRAVE_API_KEY)
-  * Certificate Transparency: crt.sh keyword polling, plus an optional live CertStream feed
-  * Feeds: your own list of URLs (link lists, lazylists, raw GitHub files) re-fetched on a timer
-  * Snowball: links, iframes and partner pages found on proxy sites
+  * Certificate Transparency: crt.sh keyword sweeps, sibling-subdomain lookups for confirmed proxy
+    domains, optional live CertStream feed
+  * Feeds: your own list of URLs re-fetched on a timer
 
-Extraction (what was learned from real sites)
-  * plain wss:// URLs
-  * config entries like  wisp:"/c30fd5cb2e2c74/"          (randomized paths)
-  * location.host + "/wispr/" style paths                  (custom paths)
-  * base64 strings, decoded both forwards AND reversed     (hidden server lists)
-  * base64-encoded HTML inside SVG/HTML files              (lazylist wrappers -> iframe targets)
+Extraction: plain wss:// URLs, wisp:"/random/" configs, location.host + "/path/", base64 decoded
+forwards and reversed, base64 HTML inside SVG/HTML wrappers. On confirmed proxy sites it also tries
+the paths that real servers use (/wisp/, /wispr/, /wi/, /socket/, /api/ ... plus paths it learns).
 
-Feature tests per server (one connection, a few small streams)
-  up, wisp version, buffer, latency, TCP works, UDP works, DNS clean, throttled, optional speed test
+Tests per server: Wisp version (full v2 handshake: UDP extension, password/key auth, MOTD), buffer,
+latency, TCP, UDP, DNS-clean, throttled, optional speed test.
 
 Usage
   pip install aiohttp
-  python wisp_hunter.py                         # run forever, Ctrl+C to stop
-  python wisp_hunter.py --feeds feeds.txt --certstream --bench-mb 1
-  python wisp_hunter.py --export-only           # just rewrite alive.json / alive.txt from the vault
-  GITHUB_TOKEN=ghp_xxx BRAVE_API_KEY=xxx python wisp_hunter.py
+  python wisp_hunter.py --seeds seeds.txt ../wss.txt --feeds feeds.txt
+  GITHUB_TOKEN=ghp_xxx URLSCAN_API_KEY=xxx BRAVE_API_KEY=xxx python wisp_hunter.py ...
+  python wisp_hunter.py --export-only
 """
 import argparse
 import asyncio
@@ -94,17 +92,39 @@ class WispConn:
         t, sid, p = await self._recv(timeout)
         if sid != 0:
             raise ValueError("bad stream id")
+        self.ext = {}
         if t == T_CONTINUE:
             self.version = "1"
-        elif t == T_INFO:                       # Wisp v2: answer with our own INFO, then expect CONTINUE
+        elif t == T_INFO:
+            # Wisp v2: INFO = major, minor, then [ext id u8][len u32 LE][data] entries
             self.version = f"{p[0]}.{p[1]}" if len(p) >= 2 else "2"
-            await self.ws.send_bytes(pkt(T_INFO, 0, bytes([2, 0])))
+            i = 2
+            while i + 5 <= len(p):
+                eid, ln = p[i], struct.unpack("<I", p[i + 1:i + 5])[0]
+                self.ext[eid] = p[i + 5:i + 5 + ln]
+                i += 5 + ln
+            reply = bytes([2, 0])
+            if 0x01 in self.ext:                  # ask for UDP if the server offers it
+                reply += bytes([0x01]) + struct.pack("<I", 0)
+            await self.ws.send_bytes(pkt(T_INFO, 0, reply))
             t, sid, p = await self._recv(timeout)
+            if t == T_CLOSE:
+                raise PermissionError("auth required" if p and p[0] in (0xc0, 0xc1, 0xc2) else "rejected")
             if t != T_CONTINUE:
                 raise ValueError("v2 without CONTINUE")
         else:
             raise ValueError("not wisp")
         self.buffer = struct.unpack("<I", p[:4])[0] if len(p) >= 4 else None
+
+    @property
+    def motd(self):
+        m = getattr(self, "ext", {}).get(0x04)
+        return m.decode("utf-8", "replace")[:300] if m else None
+
+    @property
+    def auth_required(self):
+        ext = getattr(self, "ext", {})
+        return int(any(ext.get(e, b"")[:1] == b"\x01" for e in (0x02, 0x03)))
 
     async def exchange(self, stype, host, port, payload, want, timeout):
         """Open a stream, send payload, read until `want` bytes, CLOSE or timeout.
@@ -145,7 +165,11 @@ async def check_server(session, url, bench_mb=0, timeout=8):
         async with session.ws_connect(url, timeout=timeout, heartbeat=None, max_msg_size=0) as ws:
             c = WispConn(ws)
             await c.handshake(timeout)
-            r.update(up=1, version=c.version, buffer=c.buffer, latency_ms=int((time.monotonic() - t0) * 1000))
+            r.update(up=1, version=c.version, buffer=c.buffer, latency_ms=int((time.monotonic() - t0) * 1000),
+                     motd=c.motd, auth=c.auth_required)
+            if c.auth_required:                   # password/key protected: it's Wisp, but not usable
+                r["up"], r["error"] = 0, "auth required"
+                return r
             reasons = []
 
             data, why, _ = await c.exchange(ST_TCP, TCP_TEST_HOST, 80, http_get(TCP_TEST_HOST), 12, timeout)
@@ -169,6 +193,8 @@ async def check_server(session, url, bench_mb=0, timeout=8):
                 reasons.append(why)
 
             r["throttled"] = int("throttled" in reasons)
+    except PermissionError as e:
+        r.update(up=0, auth=1, error=str(e))
     except Exception as e:
         r["error"] = type(e).__name__
     return r
@@ -268,6 +294,8 @@ CREATE TABLE IF NOT EXISTS servers (
   url TEXT PRIMARY KEY, source TEXT, first_seen REAL, last_checked REAL, up INTEGER, version TEXT,
   buffer INTEGER, latency_ms INTEGER, tcp INTEGER, udp INTEGER, dns_clean INTEGER, throttled INTEGER,
   speed_mbs REAL, error TEXT, fails INTEGER DEFAULT 0);
+CREATE TABLE IF NOT EXISTS expanded (apex TEXT PRIMARY KEY, at REAL);
+CREATE TABLE IF NOT EXISTS asked (key TEXT PRIMARY KEY, at REAL);
 """
 
 
@@ -275,6 +303,10 @@ class Vault:
     def __init__(self, path):
         self.db = sqlite3.connect(path)
         self.db.executescript(SCHEMA)
+        cols = {r[1] for r in self.db.execute("PRAGMA table_info(servers)")}
+        for col, typ in (("motd", "TEXT"), ("auth", "INTEGER")):     # upgrade older vaults
+            if col not in cols:
+                self.db.execute(f"ALTER TABLE servers ADD COLUMN {col} {typ}")
         self.db.commit()
 
     def site_seen(self, host):
@@ -297,16 +329,36 @@ class Vault:
                         (r["url"], source, now))
         self.db.execute(
             """UPDATE servers SET last_checked=?, up=?, version=?, buffer=?, latency_ms=?, tcp=?, udp=?,
-               dns_clean=?, throttled=?, speed_mbs=COALESCE(?, speed_mbs), error=?,
+               dns_clean=?, throttled=?, speed_mbs=COALESCE(?, speed_mbs), error=?, motd=?, auth=?,
                fails=CASE WHEN ?=1 THEN 0 ELSE fails+1 END WHERE url=?""",
             (now, r.get("up", 0), r.get("version"), r.get("buffer"), r.get("latency_ms"), r.get("tcp"),
              r.get("udp"), r.get("dns_clean"), r.get("throttled"), r.get("speed_mbs"), r.get("error"),
-             r.get("up", 0), r["url"]))
+             r.get("motd"), r.get("auth"), r.get("up", 0), r["url"]))
 
     def due_for_recheck(self, older_than, max_fails=6, limit=500):
         return [u for (u,) in self.db.execute(
             "SELECT url FROM servers WHERE (last_checked IS NULL OR last_checked < ?) AND fails < ? "
             "ORDER BY last_checked LIMIT ?", (time.time() - older_than, max_fails, limit))]
+
+    def up_hosts(self):
+        return sorted({host_of(u) for (u,) in self.db.execute("SELECT url FROM servers WHERE up=1")})
+
+    def learned_paths(self, top=12):
+        """Paths that real working servers use, most common first (fed back into path guessing)."""
+        counts = {}
+        for (u,) in self.db.execute("SELECT url FROM servers WHERE up=1"):
+            p = urlparse(u).path or "/"
+            if p != "/" and len(p) < 40 and not re.search(r"[0-9a-f]{10,}", p):   # skip random one-offs
+                counts[p] = counts.get(p, 0) + 1
+        return [p for p, _ in sorted(counts.items(), key=lambda x: -x[1])][:top]
+
+    def once(self, key, every_s):
+        """True if `key` hasn't been done within every_s seconds (and records it)."""
+        row = self.db.execute("SELECT at FROM asked WHERE key=?", (key,)).fetchone()
+        if row and time.time() - row[0] < every_s:
+            return False
+        self.db.execute("INSERT OR REPLACE INTO asked(key, at) VALUES(?,?)", (key, time.time()))
+        return True
 
     def stats(self):
         q = lambda s: self.db.execute(s).fetchone()[0]
@@ -319,12 +371,13 @@ class Vault:
             "dns_clean": q("SELECT COUNT(*) FROM servers WHERE up=1 AND dns_clean=1"),
             "no_throttle": q("SELECT COUNT(*) FROM servers WHERE up=1 AND throttled=0"),
             "v2": q("SELECT COUNT(*) FROM servers WHERE up=1 AND version NOT IN ('1')"),
+            "auth": q("SELECT COUNT(*) FROM servers WHERE auth=1"),
             "top_speed": q("SELECT COALESCE(MAX(speed_mbs),0) FROM servers WHERE up=1"),
         }
 
     def export(self, json_path, txt_path):
         cols = ["url", "version", "buffer", "latency_ms", "tcp", "udp", "dns_clean", "throttled",
-                "speed_mbs", "source", "last_checked"]
+                "speed_mbs", "motd", "source", "last_checked"]
         rows = [dict(zip(cols, r)) for r in self.db.execute(
             f"SELECT {','.join(cols)} FROM servers WHERE up=1 "
             "ORDER BY COALESCE(speed_mbs,0) DESC, latency_ms ASC")]
@@ -340,18 +393,86 @@ class Vault:
 
 # =============================================================== the pipeline
 
+# Paths real servers use. Tried only on sites already confirmed to be proxies.
+COMMON_PATHS = ["/wisp/", "/wispr/", "/w/", "/ws/", "/wi/", "/socket/", "/api/", "/epoxy/",
+                "/scramjet/wisp/", "/wisp-vps/"]
+
+# Shared hosting: each subdomain is a separate owner, so never expand these by apex.
+SHARED_APEXES = ("vercel.app", "workers.dev", "pages.dev", "github.io", "onrender.com", "fly.dev",
+                 "koyeb.app", "netlify.app", "amazonaws.com", "cloudfront.net", "web.app",
+                 "firebaseapp.com", "wasmer.app", "railway.app", "up.railway.app", "glitch.me",
+                 "replit.app", "repl.co", "herokuapp.com", "deno.dev", "surge.sh", "qzz.io",
+                 "indevs.in", "mydns.se", "ovh.us", "duckdns.org", "trycloudflare.com")
+
+GITHUB_REPO_QUERIES = [
+    "wisp proxy", "scramjet", "scramjet proxy", "ultraviolet proxy", "interstellar proxy", "epoxy transport",
+    "bare-mux", "libcurl-transport", "web proxy unblocker", "unblocked games proxy", "rammerhead",
+    "nebula proxy", "holy unblocker", "anura os", "wisp-server", "wisp server", "proxy site school",
+    "unblocker", "unblocked games", "math site proxy", "study site proxy", "lazylist", "browser in browser proxy",
+    "topic:scramjet", "topic:ultraviolet", "topic:wisp", "topic:web-proxy", "topic:unblocker",
+    "topic:proxy-site", "topic:unblocked-games",
+]
+# Popular proxy projects: their forks are full of deployed copies with the live URL as homepage.
+GITHUB_FORK_SOURCES = [
+    "titaniumnetwork-dev/Holy-Unblocker", "QuiteAFancyEmerald/Holy-Unblocker", "UseInterstellar/Interstellar",
+    "NebulaServices/Nebula", "titaniumnetwork-dev/Ultraviolet-App", "MercuryWorkshop/scramjet",
+    "MercuryWorkshop/scramjet-app", "MercuryWorkshop/anuraOS", "Ruby-Network/ruby", "rm250/huzzah",
+    "UseDoge/Doge-Unblocker", "Shadow-Network/Shadow", "Metallic-Web/metallic",
+]
+GITHUB_CODE_QUERIES = ['"wss://" "/wisp/"', 'wisp "wss://" path:config', '"/wisp/" scramjet',
+                       '"wisp:" "wss://"', '"setTransport" "wss://"', '"wispUrl" "wss://"']
+SEARCH_QUERIES = [
+    "ultraviolet proxy", "scramjet proxy", "interstellar proxy", "wisp proxy server", "unblocked proxy site",
+    "web proxy unblocker", "rammerhead proxy", "unblocked games proxy", "proxy site for school",
+    "nebula proxy", "holy unblocker", "best lazylist proxy links", "free wisp server", "wss wisp server list",
+    "unblocked games 2026", "math website unblocked games", "scramjet instance", "proxy links discord",
+]
+
+
+def apex_of(host):
+    parts = host.split(".")
+    if len(parts) >= 3 and len(parts[-1]) == 2 and parts[-2] in ("co", "com", "org", "net", "ac", "gov", "edu"):
+        return ".".join(parts[-3:])
+    return ".".join(parts[-2:])
+
+
 class Hunter:
     def __init__(self, args):
         self.a = args
         self.vault = Vault(args.db)
-        self.crawl_q = asyncio.Queue(maxsize=50_000)
-        self.probe_q = asyncio.Queue(maxsize=50_000)
+        self.crawl_q = asyncio.Queue(maxsize=100_000)
+        self.probe_q = asyncio.Queue(maxsize=100_000)
+        self.expand_q = asyncio.Queue()
         self.queued_sites, self.queued_probes = set(), set()
         self.host_sems = {}
+        self.busy = 0
+        self.idle_since = None
         self.counters = {"pages": 0, "scripts": 0, "probes": 0, "found_up": 0, "ct_certs": 0}
+        self.new_by_source = {}
         self.started = time.time()
         self.gh_token = os.environ.get("GITHUB_TOKEN")
         self.brave_key = os.environ.get("BRAVE_API_KEY")
+        self.urlscan_key = os.environ.get("URLSCAN_API_KEY")
+
+    # ---------- idle-aware sleeping: sources wake up early when the pipeline runs dry
+    def idle(self):
+        return self.crawl_q.empty() and self.probe_q.empty() and self.busy == 0
+
+    async def nap(self, minutes, min_minutes=5):
+        t0 = time.time()
+        while time.time() - t0 < minutes * 60:
+            await asyncio.sleep(15)
+            if (time.time() - t0 > min_minutes * 60 and self.idle_since
+                    and time.time() - self.idle_since > 90):
+                return
+
+    async def idle_watch(self):
+        while True:
+            await asyncio.sleep(5)
+            if self.idle():
+                self.idle_since = self.idle_since or time.time()
+            else:
+                self.idle_since = None
 
     # ---------- queue helpers
     @staticmethod
@@ -366,18 +487,19 @@ class Hunter:
     def queue_site(self, url, depth, source, force=False):
         h = host_of(url)
         if skip_host(h):
-            return
+            return False
         key, target = self.site_key(url)
-        if not key:
-            return
-        if key in self.queued_sites or (not force and self.vault.site_seen(key)):
-            return
+        if not key or key in self.queued_sites or (not force and self.vault.site_seen(key)):
+            return False
         self.queued_sites.add(key)
         self.vault.add_site(key, source)
+        kind = source.split(":")[0]
+        self.new_by_source[kind] = self.new_by_source.get(kind, 0) + 1
         try:
             self.crawl_q.put_nowait((target, depth, source))
         except asyncio.QueueFull:
-            pass
+            return False
+        return True
 
     def queue_probe(self, url, source, force=False):
         url = url.rstrip(".,;")
@@ -393,6 +515,16 @@ class Hunter:
             self.probe_q.put_nowait((url, source))
         except asyncio.QueueFull:
             pass
+
+    def queue_expand(self, host):
+        """Look up sibling subdomains of a confirmed proxy/server domain in certificate logs."""
+        apex = apex_of(host)
+        if any(apex == s or apex.endswith("." + s) for s in SHARED_APEXES) or re.match(r"^[\d.]+$", host):
+            return
+        if self.vault.db.execute("SELECT 1 FROM expanded WHERE apex=?", (apex,)).fetchone():
+            return
+        self.vault.db.execute("INSERT OR IGNORE INTO expanded(apex, at) VALUES(?,?)", (apex, time.time()))
+        self.expand_q.put_nowait(apex)
 
     def sem_for(self, host):
         if host not in self.host_sems:
@@ -418,9 +550,13 @@ class Hunter:
     async def crawl_worker(self, session):
         while True:
             url, depth, source = await self.crawl_q.get()
+            self.busy += 1
             try:
                 await self.crawl_one(session, url, depth, source)
+            except Exception as e:
+                print(f"[crawl] {url}: {type(e).__name__}")
             finally:
+                self.busy -= 1
                 self.crawl_q.task_done()
 
     async def crawl_one(self, session, url, depth, source):
@@ -457,38 +593,54 @@ class Hunter:
         for w in found["wss"]:
             if "${" not in w and "…" not in w and host_of(w) not in ("host", ""):
                 self.queue_probe(w, f"js:{key}")
+                self.queue_site(f"https://{host_of(w)}/", depth + 1, f"server:{key}")   # server homepages list users
         if found["proxy"] and not static_host:
-            paths = list(found["paths"])[:8] or ["/wisp/"]
-            if "/wisp/" not in paths:
-                paths.append("/wisp/")
+            # paths found in the code first, then paths real servers use
+            paths = list(found["paths"])[:8]
+            guesses = 0
+            for p in dict.fromkeys(self.vault.learned_paths() + COMMON_PATHS):   # learned paths first
+                if guesses >= self.a.guess_paths:
+                    break
+                if p not in paths:
+                    paths.append(p)
+                    guesses += 1
             for p in paths:
                 self.queue_probe(f"wss://{host}{p}", f"path:{host}")
+            self.queue_expand(host)
         for h in found["hosts"]:                      # decoded server hostnames
-            self.queue_probe(f"wss://{h}/wisp/", f"decoded:{host}")
-            self.queue_site(f"https://{h}/", depth + 1, f"decoded:{host}")
+            self.queue_probe(f"wss://{h}/wisp/", f"decoded:{key}")
+            self.queue_site(f"https://{h}/", depth + 1, f"decoded:{key}")
         if found["proxy"] and depth < self.a.depth:   # snowball only from real proxy sites
-            for l in list(found["links"])[:60]:
-                self.queue_site(l, depth + 1, f"snowball:{host}")
+            for l in list(found["links"])[:80]:
+                self.queue_site(l, depth + 1, f"snowball:{key}")
         if depth < self.a.depth:                      # encoded wrappers (lazylists) -> their targets
-            for l in list(found["hidden_links"])[:100]:
-                self.queue_site(l, depth + 1, f"hidden:{host}")
+            for l in list(found["hidden_links"])[:150]:
+                self.queue_site(l, depth + 1, f"hidden:{key}")
 
     # ---------- probe worker
     async def probe_worker(self, session):
         while True:
             url, source = await self.probe_q.get()
+            self.busy += 1
             try:
                 r = await check_server(session, url, self.a.bench_mb)
                 self.counters["probes"] += 1
-                if r["up"] or self.vault.server_seen(url):
+                if r["up"] or r.get("auth") or self.vault.server_seen(url):
                     self.vault.save_server(r, source)
                 if r["up"]:
                     self.counters["found_up"] += 1
                     feats = ",".join(k for k in ("tcp", "udp", "dns_clean") if r.get(k))
                     print(f"[+] {url}  v{r.get('version')} buf={r.get('buffer')} "
                           f"{r.get('latency_ms')}ms [{feats}]"
-                          + (f" {r['speed_mbs']}MB/s" if r.get("speed_mbs") else "") + f"  <- {source}")
+                          + (f" {r['speed_mbs']}MB/s" if r.get("speed_mbs") else "")
+                          + (f"  motd: {r['motd'][:60]!r}" if r.get("motd") else "") + f"  <- {source}")
+                    h = host_of(url)
+                    self.queue_site(f"https://{h}/", 1, f"server:{h}")   # server homepage
+                    self.queue_expand(h)
+                elif r.get("auth"):
+                    print(f"[🔒] {url}  Wisp v{r.get('version')} but needs a password  <- {source}")
             finally:
+                self.busy -= 1
                 self.probe_q.task_done()
 
     # ---------- sources
@@ -503,55 +655,86 @@ class Hunter:
                         return await r.json()
                     if r.status in (403, 429):
                         reset = int(r.headers.get("X-RateLimit-Reset", time.time() + 60))
-                        await asyncio.sleep(max(5, min(120, reset - time.time())))
+                        wait = max(5, min(300, reset - time.time()))
+                        print(f"[gh] rate limited, waiting {int(wait)}s"
+                              + ("" if self.gh_token else " (set GITHUB_TOKEN to avoid this)"))
+                        await asyncio.sleep(wait)
                         continue
                     return None
             except Exception:
                 await asyncio.sleep(5)
         return None
 
+    def _gh_homepage(self, repo, source):
+        hp = (repo.get("homepage") or "").strip()
+        if hp:
+            return self.queue_site(hp if hp.startswith("http") else "https://" + hp, 0, source)
+        # GitHub Pages deployments often have no homepage set
+        if repo.get("has_pages"):
+            owner = repo.get("owner", {}).get("login", "").lower()
+            name = repo.get("name", "")
+            if owner:
+                url = f"https://{owner}.github.io/" if name.lower() == f"{owner}.github.io" else f"https://{owner}.github.io/{name}/"
+                return self.queue_site(url, 0, source)
+        return False
+
     async def source_github(self, session):
-        repo_q = ["wisp proxy", "scramjet", "ultraviolet proxy", "interstellar proxy", "epoxy transport",
-                  "bare-mux", "libcurl-transport", "web proxy unblocker", "unblocked games proxy",
-                  "rammerhead", "nebula proxy", "holy unblocker", "anura os", "wisp-server"]
-        code_q = ['"wss://" "/wisp/"', 'wisp "wss://" path:config', '"/wisp/" scramjet', '"wisp:" "wss://"']
+        pause = 2.2 if self.gh_token else 6.5
+        sweep = 0
         while True:
-            for q in repo_q:
-                for page in (1, 2, 3):
-                    d = await self.gh(session, "/search/repositories",
-                                      {"q": q, "per_page": 100, "page": page, "sort": "updated"})
-                    items = (d or {}).get("items", [])
-                    for repo in items:
-                        hp = (repo.get("homepage") or "").strip()
-                        if hp:
-                            self.queue_site(hp if hp.startswith("http") else "https://" + hp, 0, "github:repo")
-                    await asyncio.sleep(2.2 if self.gh_token else 6.5)
-                    if len(items) < 100:
+            sweep += 1
+            before = self.new_by_source.get("github", 0)
+            since = time.strftime("%Y-%m-%d", time.gmtime(time.time() - 21 * 86400))
+            for q in GITHUB_REPO_QUERIES:
+                # alternate sort orders and a "recently created" pass so each sweep sees different repos
+                for sort, extra in (("updated", ""), ("stars", ""), ("updated", f" created:>{since}")):
+                    for page in range(1, 4 if self.gh_token else 2):
+                        d = await self.gh(session, "/search/repositories",
+                                          {"q": q + extra, "per_page": 100, "page": page, "sort": sort})
+                        items = (d or {}).get("items", [])
+                        for repo in items:
+                            self._gh_homepage(repo, "github:repo")
+                        await asyncio.sleep(pause)
+                        if len(items) < 100:
+                            break
+            for full in GITHUB_FORK_SOURCES:
+                for page in range(1, 11 if self.gh_token else 3):
+                    d = await self.gh(session, f"/repos/{full}/forks",
+                                      {"per_page": 100, "page": page, "sort": "newest"})
+                    if not isinstance(d, list) or not d:
                         break
+                    for repo in d:
+                        self._gh_homepage(repo, "github:fork")
+                    await asyncio.sleep(0.8 if self.gh_token else 2)
             if self.gh_token:
-                for q in code_q:
+                for q in GITHUB_CODE_QUERIES:
                     for page in range(1, 6):
                         d = await self.gh(session, "/search/code", {"q": q, "per_page": 100, "page": page},
                                           accept="application/vnd.github.text-match+json")
                         items = (d or {}).get("items", [])
                         for it in items:
                             for m in it.get("text_matches", []):
-                                frag = m.get("fragment", "")
-                                for w in WSS_RE.findall(frag):
+                                for w in WSS_RE.findall(m.get("fragment", "")):
                                     self.queue_probe(w, "github:code")
+                            repo = it.get("repository", {})
+                            if repo.get("full_name"):
+                                # the repo that contains the URL may itself be a deployed proxy
+                                rd = await self.gh(session, f"/repos/{repo['full_name']}", {})
+                                if rd:
+                                    self._gh_homepage(rd, "github:code")
                         await asyncio.sleep(7)                 # code search: 10 requests/min
                         if len(items) < 100:
                             break
-            await asyncio.sleep(self.a.github_every * 60)
+            print(f"[gh] sweep {sweep} done: +{self.new_by_source.get('github', 0) - before} new sites")
+            await self.nap(self.a.github_every)
 
     async def source_search(self, session):
-        queries = ["ultraviolet proxy", "scramjet proxy", "interstellar proxy", "wisp proxy server",
-                   "unblocked proxy site", "web proxy unblocker", "rammerhead proxy", "unblocked games proxy",
-                   "proxy site for school", "nebula proxy", "holy unblocker", "best lazylist proxy links"]
         while True:
-            for q in queries:
+            before = self.new_by_source.get("search", 0)
+            ddg_empty = 0
+            for q in SEARCH_QUERIES:
                 if self.brave_key:
-                    for off in range(3):
+                    for off in range(5):
                         try:
                             async with session.get("https://api.search.brave.com/res/v1/web/search",
                                                    params={"q": q, "count": 20, "offset": off},
@@ -563,17 +746,33 @@ class Hunter:
                         for x in data.get("web", {}).get("results", []):
                             self.queue_site(x.get("url", ""), 0, "search:brave")
                         await asyncio.sleep(1.2)
-                for off in (0, 30):
+                for off in (0, 30, 60):
                     try:
                         async with session.post("https://html.duckduckgo.com/html/", data={"q": q, "s": str(off)},
                                                 timeout=aiohttp.ClientTimeout(total=15)) as r:
                             html = await r.text(errors="ignore")
                     except Exception:
                         html = ""
-                    for m in re.findall(r"""uddg=([^&"']+)""", html):
+                    links = re.findall(r"""uddg=([^&"']+)""", html)
+                    if not links:
+                        ddg_empty += 1
+                        break
+                    for m in links:
                         self.queue_site(unquote(m), 0, "search:ddg")
-                    await asyncio.sleep(4)
-            await asyncio.sleep(self.a.search_every * 60)
+                    await asyncio.sleep(5)
+            if ddg_empty >= len(SEARCH_QUERIES) - 1:
+                print("[search] DuckDuckGo returned nothing (probably rate-limiting you). "
+                      "Set BRAVE_API_KEY for reliable search.")
+            print(f"[search] sweep done: +{self.new_by_source.get('search', 0) - before} new sites")
+            await self.nap(self.a.search_every)
+
+    async def crtsh(self, session, query):
+        try:
+            async with session.get("https://crt.sh/", params={"q": query, "output": "json", "exclude": "expired"},
+                                   timeout=aiohttp.ClientTimeout(total=90)) as r:
+                return await r.json(content_type=None) if r.status == 200 else []
+        except Exception:
+            return []
 
     def ct_keywords(self):
         kws = ["unblock", "proxy", "wisp", "scramjet", "ultraviolet", "interstellar", "rammerhead", "lazylist"]
@@ -583,14 +782,9 @@ class Hunter:
 
     async def source_crtsh(self, session):
         while True:
+            before = self.new_by_source.get("ct", 0)
             for kw in self.ct_keywords():
-                try:
-                    async with session.get("https://crt.sh/", params={"q": f"%{kw}%", "output": "json",
-                                                                       "exclude": "expired"},
-                                           timeout=aiohttp.ClientTimeout(total=90)) as r:
-                        rows = await r.json(content_type=None) if r.status == 200 else []
-                except Exception:
-                    rows = []
+                rows = await self.crtsh(session, f"%{kw}%")
                 rows.sort(key=lambda x: x.get("entry_timestamp", ""), reverse=True)
                 for row in rows[: self.a.crt_per_keyword]:
                     for name in row.get("name_value", "").split("\n"):
@@ -598,7 +792,53 @@ class Hunter:
                         if DOMAIN_RE.match(name):
                             self.queue_site(f"https://{name}/", 0, f"ct:{kw}")
                 await asyncio.sleep(3)
-            await asyncio.sleep(self.a.crt_every * 60)
+            print(f"[ct] crt.sh sweep done: +{self.new_by_source.get('ct', 0) - before} new sites")
+            await self.nap(self.a.crt_every)
+
+    async def expand_worker(self, session):
+        """Sibling subdomains of confirmed proxy domains (shadow-3.example.net -> shadow-1, shadow-2 ...)."""
+        while True:
+            apex = await self.expand_q.get()
+            rows = await self.crtsh(session, f"%.{apex}")
+            n = 0
+            for row in rows[:400]:
+                for name in row.get("name_value", "").split("\n"):
+                    name = name.strip().lstrip("*.").lower()
+                    if DOMAIN_RE.match(name) and name.endswith(apex):
+                        n += self.queue_site(f"https://{name}/", 1, f"subdomain:{apex}")
+            if n:
+                print(f"[sub] {apex}: +{n} sibling subdomains")
+            await asyncio.sleep(6)
+
+    async def source_urlscan(self, session):
+        """urlscan.io records which WebSocket servers each scanned page connected to.
+        Asking 'which pages connected to <known wisp server>' finds the proxy sites that use it."""
+        headers = {"API-Key": self.urlscan_key} if self.urlscan_key else {}
+        while True:
+            before = self.new_by_source.get("urlscan", 0)
+            queries = ["websockets.urls:/.*\\/wisp\\/.*/", "page.title:scramjet", "page.title:interstellar"]
+            queries += [f"domain:{h} AND NOT page.domain:{h}" for h in self.vault.up_hosts()]
+            for q in queries:
+                if not self.vault.once(f"urlscan:{q}", self.a.urlscan_every * 60):
+                    continue
+                try:
+                    async with session.get("https://urlscan.io/api/v1/search/", params={"q": q, "size": 100},
+                                           headers=headers, timeout=aiohttp.ClientTimeout(total=30)) as r:
+                        if r.status == 429:
+                            print("[urlscan] rate limited; pausing 10 min"
+                                  + ("" if self.urlscan_key else " (a free URLSCAN_API_KEY raises the limit)"))
+                            await asyncio.sleep(600)
+                            continue
+                        data = await r.json() if r.status == 200 else {}
+                except Exception:
+                    data = {}
+                for res in data.get("results", []):
+                    page = res.get("page", {})
+                    if page.get("url"):
+                        self.queue_site(page["url"], 0, "urlscan")
+                await asyncio.sleep(4 if self.urlscan_key else 12)
+            print(f"[urlscan] sweep done: +{self.new_by_source.get('urlscan', 0) - before} new sites")
+            await self.nap(30)
 
     async def source_certstream(self, session):
         """Live CT firehose. Only domains whose names match keywords are crawled; only crawled pages
@@ -637,10 +877,10 @@ class Hunter:
                 for w in found["wss"]:
                     self.queue_probe(w, f"feed:{host_of(feed)}")
                 for l in found["links"] | found["hidden_links"] | set(re.findall(r"https?://[^\s\"'<>)]+", text)):
-                    self.queue_site(l, 0, f"feed:{host_of(feed)}", force=False)
+                    self.queue_site(l, 0, f"feed:{host_of(feed)}")
                 for h in found["hosts"]:
                     self.queue_site(f"https://{h}/", 0, f"feed:{host_of(feed)}")
-            await asyncio.sleep(self.a.feeds_every * 60)
+            await self.nap(self.a.feeds_every, min_minutes=3)
 
     async def source_seeds(self):
         for path in self.a.seeds or []:
@@ -651,6 +891,7 @@ class Hunter:
                         continue
                     if l.startswith(("ws://", "wss://")):
                         self.queue_probe(l, "seed", force=True)
+                        self.queue_site(f"https://{host_of(l)}/", 0, "seed")
                     else:
                         self.queue_site(l if l.startswith("http") else "https://" + l, 0, "seed", force=True)
 
@@ -662,52 +903,67 @@ class Hunter:
             await asyncio.sleep(60)
 
     async def recrawl_loop(self):
-        """Re-crawl known proxy sites periodically; their configs and server lists change."""
+        """Re-crawl known proxy sites periodically (sooner when idle); their configs and server lists change."""
         while True:
-            await asyncio.sleep(self.a.recrawl_every * 60)
+            await self.nap(self.a.recrawl_every, min_minutes=15)
             hosts = [h for (h,) in self.vault.db.execute(
-                "SELECT host FROM sites WHERE is_proxy=1 AND last_crawled < ?",
-                (time.time() - self.a.recrawl_every * 60,))]
+                "SELECT host FROM sites WHERE is_proxy=1 AND (last_crawled IS NULL OR last_crawled < ?)",
+                (time.time() - 30 * 60,))]
             self.queued_sites.difference_update(hosts)
             for h in hosts:
-                self.queue_site(f"https://{h}/" + ("index.html" if "amazonaws.com/" in h else ""), 0, "recrawl", force=True)
+                self.queue_site(f"https://{h}/" + ("index.html" if "amazonaws.com/" in h else ""), 0, "recrawl",
+                                force=True)
+            if hosts:
+                print(f"[recrawl] re-reading {len(hosts)} proxy sites")
 
     async def stats_loop(self):
+        last, last_t = dict(self.counters), time.time()
         while True:
             await asyncio.sleep(self.a.stats_every)
             self.vault.commit()
             s = self.vault.stats()
             n = self.vault.export(self.a.out_json, self.a.out_txt)
-            up_h = (time.time() - self.started) / 3600
+            now = time.time()
+            per_h = lambda k: (self.counters[k] - last[k]) * 3600 / max(1, now - last_t)   # current rate
             c = self.counters
+            src = " ".join(f"{k}:{v}" for k, v in sorted(self.new_by_source.items(), key=lambda x: -x[1]))
+            state = f"idle {int(now - self.idle_since)}s, sources waking soon" if self.idle_since else "working"
             print(f"\n=== vault: {s['servers']} servers ({s['up']} up, {s['udp']} UDP, {s['dns_clean']} DNS-clean, "
-                  f"{s['no_throttle']} no-throttle, v2: {s['v2']}, top {s['top_speed']} MB/s) | "
+                  f"{s['no_throttle']} no-throttle, v2: {s['v2']}, locked: {s['auth']}, top {s['top_speed']} MB/s) | "
                   f"sites {s['sites']} ({s['proxy_sites']} proxy)")
-            print(f"    queues: crawl {self.crawl_q.qsize()} probe {self.probe_q.qsize()} | "
-                  f"{c['pages'] / up_h:.0f} pages/h, {c['scripts'] / up_h:.0f} js/h, {c['probes'] / up_h:.0f} probes/h"
-                  + (f", {c['ct_certs']} CT certs" if self.a.certstream else "")
-                  + f" | exported {n} -> {self.a.out_txt}\n")
+            print(f"    now: {per_h('pages'):.0f} pages/h, {per_h('scripts'):.0f} js/h, {per_h('probes'):.0f} probes/h"
+                  + (f", {per_h('ct_certs'):.0f} CT certs/h" if self.a.certstream else "")
+                  + f" | queues: crawl {self.crawl_q.qsize()} probe {self.probe_q.qsize()} "
+                  f"expand {self.expand_q.qsize()} | {state}")
+            print(f"    new sites by source: {src or '-'} | exported {n} -> {self.a.out_txt}\n")
+            last, last_t = dict(self.counters), now
 
     async def run(self):
-        conn = aiohttp.TCPConnector(limit=self.a.crawlers + self.a.probers + 20, ttl_dns_cache=300)
-        headers = {"User-Agent": "Mozilla/5.0 (wisp-hunter; +https://github.com/)"}
+        conn = aiohttp.TCPConnector(limit=self.a.crawlers + self.a.probers + 30, ttl_dns_cache=300)
+        headers = {"User-Agent": "Mozilla/5.0 (wisp-hunter)"}
         async with aiohttp.ClientSession(connector=conn, headers=headers) as session:
             await self.source_seeds()
             tasks = [asyncio.create_task(self.crawl_worker(session)) for _ in range(self.a.crawlers)]
             tasks += [asyncio.create_task(self.probe_worker(session)) for _ in range(self.a.probers)]
-            tasks += [asyncio.create_task(self.recheck_loop()), asyncio.create_task(self.recrawl_loop()),
-                      asyncio.create_task(self.stats_loop())]
+            tasks += [asyncio.create_task(x) for x in (
+                self.recheck_loop(), self.recrawl_loop(), self.stats_loop(), self.idle_watch(),
+                self.expand_worker(session))]
             if not self.a.no_github:
                 tasks.append(asyncio.create_task(self.source_github(session)))
             if not self.a.no_search:
                 tasks.append(asyncio.create_task(self.source_search(session)))
             if not self.a.no_crt:
                 tasks.append(asyncio.create_task(self.source_crtsh(session)))
+            if not self.a.no_urlscan:
+                tasks.append(asyncio.create_task(self.source_urlscan(session)))
             if self.a.certstream:
                 tasks.append(asyncio.create_task(self.source_certstream(session)))
             if self.a.feeds:
                 tasks.append(asyncio.create_task(self.source_feeds(session)))
-            print(f"[*] hunter running: {self.a.crawlers} crawlers, {self.a.probers} probers. Ctrl+C to stop.")
+            keys = [k for k, v in (("GitHub", self.gh_token), ("Brave", self.brave_key),
+                                   ("urlscan", self.urlscan_key)) if v]
+            print(f"[*] hunter v2 running: {self.a.crawlers} crawlers, {self.a.probers} probers. "
+                  f"API keys: {', '.join(keys) or 'none (add GITHUB_TOKEN for much better results)'}. Ctrl+C to stop.")
             try:
                 await asyncio.gather(*tasks)
             finally:
@@ -723,22 +979,25 @@ def main():
     ap.add_argument("--feeds", help="file of feed URLs (link lists, lazylists, raw files) re-fetched on a timer")
     ap.add_argument("--crawlers", type=int, default=40)
     ap.add_argument("--probers", type=int, default=60)
-    ap.add_argument("--depth", type=int, default=2, help="snowball hops from proxy sites")
+    ap.add_argument("--depth", type=int, default=3, help="snowball hops from proxy sites")
     ap.add_argument("--max-scripts", type=int, default=40, help="JS files fetched per site")
+    ap.add_argument("--guess-paths", type=int, default=6, help="common Wisp paths tried on confirmed proxy sites")
     ap.add_argument("--bench-mb", type=int, default=0, help="speed test size (0=off, 1 or 10). Uses the server's bandwidth.")
     ap.add_argument("--certstream", action="store_true", help="also read a live CertStream feed")
     ap.add_argument("--certstream-url", default="wss://certstream.calidog.io/")
     ap.add_argument("--ct-broad", action="store_true", help="add study/math/edu-style CT keywords (noisy)")
-    ap.add_argument("--crt-per-keyword", type=int, default=200)
+    ap.add_argument("--crt-per-keyword", type=int, default=300)
     ap.add_argument("--no-github", action="store_true")
     ap.add_argument("--no-search", action="store_true")
     ap.add_argument("--no-crt", action="store_true")
-    ap.add_argument("--github-every", type=int, default=180, help="minutes between GitHub sweeps")
-    ap.add_argument("--search-every", type=int, default=240, help="minutes between search sweeps")
-    ap.add_argument("--crt-every", type=int, default=60, help="minutes between crt.sh sweeps")
+    ap.add_argument("--no-urlscan", action="store_true")
+    ap.add_argument("--github-every", type=int, default=60, help="max minutes between GitHub sweeps")
+    ap.add_argument("--search-every", type=int, default=120, help="max minutes between search sweeps")
+    ap.add_argument("--crt-every", type=int, default=30, help="max minutes between crt.sh sweeps")
+    ap.add_argument("--urlscan-every", type=int, default=360, help="minutes before repeating a urlscan query")
     ap.add_argument("--feeds-every", type=int, default=30)
     ap.add_argument("--recheck-every", type=int, default=30, help="minutes between server re-tests")
-    ap.add_argument("--recrawl-every", type=int, default=360, help="minutes between proxy-site re-crawls")
+    ap.add_argument("--recrawl-every", type=int, default=120, help="max minutes between proxy-site re-crawls")
     ap.add_argument("--stats-every", type=int, default=60, help="seconds between stats/export")
     ap.add_argument("--export-only", action="store_true")
     a = ap.parse_args()

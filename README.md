@@ -148,11 +148,14 @@ The table is updated automatically every 6 hours by a GitHub Action (`.github/wo
 
 | Source | How |
 |---|---|
-| **GitHub** | Repo search for proxy projects (homepage links) and code search for hard-coded `wss://` URLs |
+| **GitHub** | Repo search with rotating sort orders and a "recently created" pass, topics, **forks of popular proxy projects** (deployed copies with their live URL as homepage), GitHub Pages sites, and code search for hard-coded `wss://` URLs |
+| **urlscan.io** | Asks which scanned pages **connected to a known Wisp server**. Each one is a proxy site using that server, and often a backup server too. Also searches for pages with `/wisp/` WebSockets. |
 | **Search engines** | DuckDuckGo (no key needed) and Brave Search (optional key) |
-| **Certificate logs** | crt.sh searches, plus an optional live CertStream feed, for brand-new domains with proxy-like names |
+| **Certificate logs** | crt.sh keyword searches, **sibling subdomains** of every confirmed proxy domain (finds `shadow-1`, `shadow-2` … from `shadow-3`), plus an optional live CertStream feed |
 | **Feeds** | Pages you list in `feeds.txt` (lazylists, link lists), re-fetched every 30 min |
-| **Snowball** | Links, iframes and partner pages found on proxy sites it has already confirmed |
+| **Snowball** | Links, iframes and partner pages on confirmed proxy sites, plus each Wisp server's own homepage (many list the sites that use them) |
+
+Every source **wakes up early whenever the queues run dry**, so the hunter never sits idle. On confirmed proxy sites it also tries the paths real servers use (`/wisp/`, `/wispr/`, `/wi/`, `/socket/`, `/api/` …), including paths it **learns** from servers it has already found.
 
 ### Hidden servers it can find
 
@@ -211,6 +214,8 @@ Real proxy sites hide their servers. The hunter handles every trick found so far
 - `[+]` lines are working servers: version, buffer, latency, the features that passed, and where it found the server.
 - Results are saved to `alive.txt` (working URLs) and `alive.json` (with stats) in the `tools` folder, updated every minute.
 - Everything is stored in `wisp_vault.db`, so you can stop it with **Ctrl+C** and pick up where you left off.
+- `[🔒]` lines are Wisp v2 servers that need a password. They're recorded but never exported.
+- The stats block shows **current** rates, **new sites per source** (so you can see which sources are working), and whether it's `working` or `idle` (idle means sources are about to wake up).
 
 ### Options
 
@@ -218,6 +223,9 @@ Real proxy sites hide their servers. The hunter handles every trick found so far
 |---|---|
 | `GITHUB_TOKEN=ghp_...` (before the command) | **Strongly recommended.** Raises GitHub's limits and turns on code search. Make one at GitHub → Settings → Developer settings → Personal access tokens. It needs no permissions. On Windows: `set GITHUB_TOKEN=ghp_...` first. |
 | `BRAVE_API_KEY=...` | Adds Brave Search (free tier at brave.com/search/api) |
+| `URLSCAN_API_KEY=...` | Raises urlscan.io limits (free account at urlscan.io). urlscan works without it, just slower. |
+| `--guess-paths 6` | How many common Wisp paths to try on each confirmed proxy site |
+| `--no-urlscan` / `--no-github` / `--no-search` / `--no-crt` | Turn a source off |
 | `--certstream` | Also reads the live certificate feed (about 1,000 new HTTPS sites per second) |
 | `--ct-broad` | Adds study-sounding certificate keywords (math, study, edu, class...). Finds disguised sites, but it's much noisier. |
 | `--bench-mb 1` | Speed test with a 1 MB download per server. Off by default because it uses the server owner's bandwidth. |
@@ -232,7 +240,9 @@ Real proxy sites hide their servers. The hunter handles every trick found so far
 | `can't open file ... wisp_hunter.py` | Terminal isn't in the `tools` folder. `cd` into it first (step 4). |
 | Prompt shows `quote>` | You pasted a stray quote mark. Press **Ctrl+C** and type the command by hand. |
 | Stats show `0 up` and `0 js/h` | Mac: run **Install Certificates** (step 2). Otherwise your network or a filter is blocking connections, so try a different network. |
-| GitHub results are slow | Add a `GITHUB_TOKEN`. |
+| GitHub results are slow / `[gh] rate limited` | Add a `GITHUB_TOKEN`. |
+| `[search] DuckDuckGo returned nothing` | DuckDuckGo is rate-limiting you. Add a `BRAVE_API_KEY`, or ignore it since the other sources keep working. |
+| Stuck at the same numbers for a long time | Normal once it has found what's reachable. New proxy sites appear daily, and it re-sweeps every source on its own. Add API keys to reach more. |
 
 **Be considerate:** the hunter only probes sites whose code looks like a proxy, waits out rate limits instead of getting around them, and limits itself to 2 requests per site at a time. Please keep it that way.
 

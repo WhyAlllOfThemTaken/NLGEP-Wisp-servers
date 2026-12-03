@@ -158,7 +158,111 @@ class WispConn:
         return bytes(got), reason, time.monotonic() - t0
 
 
-async def check_server(session, url, bench_mb=0, timeout=8):
+    async def https_get(self, host, path="/", timeout=15, max_bytes=300_000):
+        """Fetch https://host/path through this Wisp connection with real TLS (certificate checked).
+        Returns (status_code or None, body_bytes, error or None, elapsed_seconds)."""
+        import ssl
+        sid = self.next_sid
+        self.next_sid += 1
+        t0 = time.monotonic()
+        ctx = ssl.create_default_context()
+        inc, out = ssl.MemoryBIO(), ssl.MemoryBIO()
+        tls = ctx.wrap_bio(inc, out, server_hostname=host)
+        await self.ws.send_bytes(connect_pkt(sid, ST_TCP, host, 443))
+
+        async def flush():
+            data = out.read()
+            if data:
+                await self.ws.send_bytes(pkt(T_DATA, sid, data))
+
+        async def pump():
+            """Wait for the next DATA for our stream and feed it to TLS. False when the stream closed."""
+            while True:
+                left = timeout - (time.monotonic() - t0)
+                if left <= 0:
+                    raise asyncio.TimeoutError
+                t, s_, p_ = await self._recv(left)
+                if s_ != sid:
+                    continue
+                if t == T_DATA:
+                    inc.write(p_)
+                    return True
+                if t == T_CLOSE:
+                    self._close_reason = CLOSE_REASONS.get(p_[0], hex(p_[0])) if p_ else "closed"
+                    inc.write_eof()
+                    return False
+
+        self._close_reason = None
+        try:
+            while True:                                   # TLS handshake
+                try:
+                    tls.do_handshake()
+                    break
+                except ssl.SSLWantReadError:
+                    await flush()
+                    if not await pump():
+                        return None, b"", self._close_reason or "closed during TLS", time.monotonic() - t0
+            tls.write(f"GET {path} HTTP/1.1\r\nHost: {host}\r\nUser-Agent: Mozilla/5.0 (wisp-checker)\r\n"
+                      f"Accept: text/html,*/*\r\nAccept-Encoding: identity\r\nConnection: close\r\n\r\n".encode())
+            await flush()
+            body = bytearray()
+            while len(body) < max_bytes:
+                try:
+                    chunk = tls.read(65536)
+                    if not chunk:
+                        break
+                    body += chunk
+                    continue
+                except ssl.SSLWantReadError:
+                    pass
+                except (ssl.SSLZeroReturnError, ssl.SSLEOFError):
+                    break
+                if not await pump():
+                    try:
+                        body += tls.read(65536)
+                    except Exception:
+                        pass
+                    break
+            m = re.match(rb"HTTP/1\.[01] (\d{3})", bytes(body[:20]))
+            return (int(m.group(1)) if m else None), bytes(body), None, time.monotonic() - t0
+        except ssl.SSLCertVerificationError:
+            return None, b"", "bad certificate (traffic tampered with?)", time.monotonic() - t0
+        except ssl.SSLError as e:
+            return None, b"", f"TLS error: {e.reason or e}", time.monotonic() - t0
+        except (asyncio.TimeoutError, ConnectionError):
+            return None, b"", self._close_reason or "timeout", time.monotonic() - t0
+        finally:
+            try:
+                await self.ws.send_bytes(pkt(T_CLOSE, sid, b"\x02"))
+            except Exception:
+                pass
+
+
+async def site_test(conn, site, timeout=15):
+    """Load https://<site>/ through the tunnel and check it's the real page. Returns a small dict."""
+    site = site.strip().removeprefix("https://").removeprefix("http://").strip("/")
+    host, _, path = site.partition("/")
+    path = "/" + path
+    for _ in range(3):                                    # follow up to 2 redirects on the same scheme
+        code, body, err, el = await conn.https_get(host, path, timeout)
+        if code in (301, 302, 303, 307, 308):
+            loc = re.search(rb"\r\n[Ll]ocation:\s*(\S+)", body)
+            if loc:
+                nxt = urljoin(f"https://{host}{path}", loc.group(1).decode(errors="ignore"))
+                if nxt.startswith("https://"):
+                    host, path = host_of(nxt), urlparse(nxt).path or "/"
+                    continue
+        break
+    head, _, html = body.partition(b"\r\n\r\n")
+    title = re.search(rb"<title[^>]*>(.*?)</title>", html, re.I | re.S)
+    title = title.group(1).decode("utf-8", "replace").strip()[:80] if title else None
+    blocked = bool(re.search(rb"blocked|access denied|forbidden|not allowed|filtered", html[:5000], re.I)) and code != 200
+    ok = code == 200 and len(html) > 500 and not blocked
+    return {"ok": int(ok), "code": code, "ms": int(el * 1000), "bytes": len(html), "title": title,
+            "error": err or (None if ok else ("blocked page" if blocked else f"HTTP {code}" if code else "no response"))}
+
+
+async def check_server(session, url, bench_mb=0, timeout=8, site=None):
     r = {"url": url, "up": 0}
     try:
         t0 = time.monotonic()
@@ -191,6 +295,9 @@ async def check_server(session, url, bench_mb=0, timeout=8):
                 if len(data) > size // 4 and el > 0:
                     r["speed_mbs"] = round(len(data) / el / 1e6, 2)
                 reasons.append(why)
+
+            if site:
+                r["site"] = await site_test(c, site, timeout=max(timeout, 15))
 
             r["throttled"] = int("throttled" in reasons)
     except PermissionError as e:

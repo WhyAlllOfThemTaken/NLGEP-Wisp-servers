@@ -83,6 +83,7 @@ The table is updated automatically every 6 hours by a GitHub Action (`.github/wo
 - **UDP:** supports UDP streams (needed by some games and voice chat)
 - **DNS clean:** doesn't block ad and tracker domains. Servers without it use filtering DNS, which can break sites that depend on those domains.
 - **Buffer:** the flow-control buffer the server reports (higher is better for big downloads)
+- **Loads cuberealm.io:** the server actually loads `https://cuberealm.io/` through the tunnel with real TLS (certificate checked) and returns the real CubeRealm page, not a block or filter page. The number is how long the page took. This tests the website, not the in-game connection.
 
 <!-- SERVERS:START -->
 **90 / 108 working** · UDP: 43 · DNS-clean: 81 · last checked 2026-12-03 22:24 UTC

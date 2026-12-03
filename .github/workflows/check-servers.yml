@@ -8,6 +8,8 @@ on:
     paths:
       - wispserverlist.txt
       - wss.txt
+      - tools/check_list.py
+      - .github/workflows/check-servers.yml
 
 permissions:
   contents: write
@@ -19,7 +21,7 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
 
@@ -31,6 +33,8 @@ jobs:
         run: pip install aiohttp
 
       - name: Test every server in the list
+        env:
+          SITE_TEST: cuberealm.io     # every working server must load this site over HTTPS
         run: python tools/check_list.py
 
       - name: Commit results

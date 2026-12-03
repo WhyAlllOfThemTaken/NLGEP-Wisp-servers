@@ -1,0 +1,6 @@
+# hunter output (local runs)
+*.db
+*.db-journal
+tools/alive.txt
+tools/alive.json
+__pycache__/

@@ -1,0 +1,4 @@
+# Feeds: pages re-fetched every 30 minutes. Every link, wss:// URL and encoded wrapper inside gets queued.
+# Good feeds: lazylists, link-list pages, raw GitHub files that list proxy links.
+https://i-love-studying.web.app/
+https://raw.githubusercontent.com/CaptainCSS/i-love-studying-v7/main/index.html

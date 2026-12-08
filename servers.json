@@ -1,12 +1,12 @@
 {
- "checked_at": "2026-12-08 01:56 UTC",
+ "checked_at": "2026-12-08 18:14 UTC",
  "servers": [
   {
    "url": "wss://dify.mystudy.lol/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 619,
+   "latency_ms": 696,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -23,24 +23,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 726,
+    "ms": 725,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://arsenic.smartfoloo.space/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 106,
+   "latency_ms": 121,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -59,24 +60,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 414,
+    "ms": 306,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://tokyo.new-updates.info/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 578,
+   "latency_ms": 729,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -95,24 +97,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 848,
+    "ms": 925,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://olive-fun.com/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 150,
+   "latency_ms": 70,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -131,24 +134,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 187,
+    "ms": 301,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://ao.soccer/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 417,
+   "latency_ms": 535,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -167,24 +171,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 218,
+    "ms": 747,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://endiseducation.org/c30fd5cb2e2c74/",
    "up": 1,
    "version": "1",
    "buffer": 1024,
-   "latency_ms": 153,
+   "latency_ms": 25,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -203,24 +208,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 198,
+    "ms": 277,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://mizumath.com/wispr/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 186,
+   "latency_ms": 70,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 0,
@@ -239,25 +245,26 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
-    "ok": 1,
-    "code": 200,
-    "ms": 156,
-    "title": "CubeRealm.io",
-    "error": null
+    "ok": 0,
+    "code": null,
+    "ms": 10319,
+    "title": null,
+    "error": "unreachable"
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://mizumath.com/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 185,
-   "tcp": 1,
+   "latency_ms": 71,
+   "tcp": 0,
    "udp": 1,
    "dns_clean": 0,
    "throttled": 0,
@@ -275,24 +282,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
-    "ok": 1,
-    "code": 200,
-    "ms": 133,
-    "title": "CubeRealm.io",
-    "error": null
+    "ok": 0,
+    "code": null,
+    "ms": 10332,
+    "title": null,
+    "error": "unreachable"
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://definitelyscience.com/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 226,
+   "latency_ms": 653,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -310,24 +318,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 221,
+    "ms": 676,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://mages.io/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 318,
+   "latency_ms": 251,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -345,20 +354,158 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 379,
+    "ms": 372,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://lichology.com/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 247,
+   "tcp": 1,
+   "udp": 1,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "site": {
+    "site": "cuberealm.io",
+    "ok": 1,
+    "code": 200,
+    "ms": 325,
+    "title": "CubeRealm.io",
+    "error": null
+   },
+   "last_up": "2026-12-08 18:14"
+  },
+  {
+   "url": "wss://motor-cycle-part.org/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 168,
+   "tcp": 1,
+   "udp": 0,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "site": {
+    "site": "cuberealm.io",
+    "ok": 1,
+    "code": 200,
+    "ms": 641,
+    "title": "CubeRealm.io",
+    "error": null
+   },
+   "last_up": "2026-12-08 18:14"
+  },
+  {
+   "url": "wss://wisp.terbiumon.top/wisp/",
+   "up": 0,
+   "version": null,
+   "buffer": null,
+   "latency_ms": null,
+   "tcp": null,
+   "udp": null,
+   "dns_clean": null,
+   "throttled": null,
+   "error": "WSServerHandshakeError",
+   "history": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "site": null,
+   "last_up": "2026-12-08 01:56"
+  },
+  {
+   "url": "wss://anura.pro/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 256,
+   "tcp": 1,
+   "udp": 0,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "site": {
+    "site": "cuberealm.io",
+    "ok": 1,
+    "code": 200,
+    "ms": 599,
+    "title": "CubeRealm.io",
+    "error": null
+   },
+   "last_up": "2026-12-08 18:14"
+  },
+  {
+   "url": "wss://wisp.mercurywork.shop/",
    "up": 1,
    "version": "1",
    "buffer": 128,
@@ -380,39 +527,6 @@
     1,
     1,
     1,
-    1
-   ],
-   "site": {
-    "site": "cuberealm.io",
-    "ok": 1,
-    "code": 200,
-    "ms": 231,
-    "title": "CubeRealm.io",
-    "error": null
-   },
-   "last_up": "2026-12-08 01:56"
-  },
-  {
-   "url": "wss://motor-cycle-part.org/wisp/",
-   "up": 1,
-   "version": "1",
-   "buffer": 128,
-   "latency_ms": 483,
-   "tcp": 1,
-   "udp": 0,
-   "dns_clean": 0,
-   "throttled": 0,
-   "error": null,
-   "history": [
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
     1,
     1,
     1
@@ -421,124 +535,18 @@
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 224,
+    "ms": 480,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
-  },
-  {
-   "url": "wss://wisp.terbiumon.top/wisp/",
-   "up": 1,
-   "version": "1",
-   "buffer": 128,
-   "latency_ms": 262,
-   "tcp": 1,
-   "udp": 1,
-   "dns_clean": 1,
-   "throttled": 0,
-   "error": null,
-   "history": [
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1
-   ],
-   "site": {
-    "site": "cuberealm.io",
-    "ok": 1,
-    "code": 200,
-    "ms": 442,
-    "title": "CubeRealm.io",
-    "error": null
-   },
-   "last_up": "2026-12-08 01:56"
-  },
-  {
-   "url": "wss://anura.pro/",
-   "up": 1,
-   "version": "1",
-   "buffer": 128,
-   "latency_ms": 299,
-   "tcp": 1,
-   "udp": 0,
-   "dns_clean": 1,
-   "throttled": 0,
-   "error": null,
-   "history": [
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1
-   ],
-   "site": {
-    "site": "cuberealm.io",
-    "ok": 0,
-    "code": null,
-    "ms": null,
-    "title": null,
-    "error": "ClientConnectionResetError: Cannot write to closing transport"
-   },
-   "last_up": "2026-12-08 01:56"
-  },
-  {
-   "url": "wss://wisp.mercurywork.shop/",
-   "up": 1,
-   "version": "1",
-   "buffer": 128,
-   "latency_ms": 426,
-   "tcp": 1,
-   "udp": 1,
-   "dns_clean": 1,
-   "throttled": 0,
-   "error": null,
-   "history": [
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1
-   ],
-   "site": {
-    "site": "cuberealm.io",
-    "ok": 1,
-    "code": 200,
-    "ms": 540,
-    "title": "CubeRealm.io",
-    "error": null
-   },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://daydreamx.pro/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 1024,
-   "latency_ms": 200,
+   "latency_ms": 128,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -556,24 +564,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 2414,
+    "ms": 241,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://gointospace.app/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 1024,
-   "latency_ms": 143,
+   "latency_ms": 124,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -591,24 +600,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 142,
+    "ms": 281,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://truffled.lol/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 65536,
-   "latency_ms": 146,
+   "latency_ms": 43,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -626,24 +636,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 142,
+    "ms": 161,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://wisp.freewisp.org/",
    "up": 1,
    "version": "1",
    "buffer": 2097152,
-   "latency_ms": 298,
+   "latency_ms": 351,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -661,24 +672,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 262,
+    "ms": 373,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://hyprproxy.lrga.space/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 183,
+   "latency_ms": 256,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 0,
@@ -696,27 +708,28 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 249,
+    "ms": 618,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://fern.best/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 248,
-   "tcp": 0,
+   "latency_ms": 80,
+   "tcp": 1,
    "udp": 0,
-   "dns_clean": 0,
+   "dns_clean": 1,
    "throttled": 0,
    "error": null,
    "history": [
@@ -731,24 +744,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
-    "ok": 0,
-    "code": null,
-    "ms": 15000,
-    "title": null,
-    "error": "timeout"
+    "ok": 1,
+    "code": 200,
+    "ms": 493,
+    "title": "CubeRealm.io",
+    "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://hurt-agata-liventcord-api-7072e9a6.koyeb.app/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 390,
+   "latency_ms": 229,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -766,17 +780,18 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 582,
+    "ms": 551,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://phantom.lol/wisp/",
@@ -801,6 +816,7 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "site": null,
@@ -811,7 +827,7 @@
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 158,
+   "latency_ms": 591,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 0,
@@ -829,24 +845,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 98,
+    "ms": 537,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://wisp.webmc.fun/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 283,
+   "latency_ms": 596,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -864,24 +881,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 288,
+    "ms": 596,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://wisp.webmc.fun/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 211,
+   "latency_ms": 159,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -899,24 +917,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 614,
+    "ms": 181,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://shadow-3.swanndvr.net/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 234,
+   "latency_ms": 242,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -934,24 +953,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 168,
+    "ms": 209,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://shadow.curesoutpost.com/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 157,
+   "latency_ms": 168,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -969,24 +989,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 179,
+    "ms": 138,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://pgis-wisp.joytree.site/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 558,
+   "latency_ms": 599,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -1004,20 +1025,93 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 682,
+    "ms": 768,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://petezahgames.com/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 266,
+   "tcp": 1,
+   "udp": 1,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1
+   ],
+   "site": {
+    "site": "cuberealm.io",
+    "ok": 1,
+    "code": 200,
+    "ms": 370,
+    "title": "CubeRealm.io",
+    "error": null
+   },
+   "last_up": "2026-12-08 18:14"
+  },
+  {
+   "url": "wss://tungtung.best/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 127,
+   "latency_ms": 249,
+   "tcp": 0,
+   "udp": 0,
+   "dns_clean": 0,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "site": {
+    "site": "cuberealm.io",
+    "ok": 0,
+    "code": null,
+    "ms": null,
+    "title": null,
+    "error": "ClientConnectionResetError: Cannot write to closing transport"
+   },
+   "last_up": "2026-12-08 18:14"
+  },
+  {
+   "url": "wss://wisp.baby/",
    "up": 0,
    "version": null,
    "buffer": null,
@@ -1026,7 +1120,7 @@
    "udp": null,
    "dns_clean": null,
    "throttled": null,
-   "error": "ClientConnectorError",
+   "error": "ClientConnectorCertificateError",
    "history": [
     1,
     1,
@@ -1042,75 +1136,6 @@
     0
    ],
    "site": null,
-   "last_up": "2026-12-07 07:59"
-  },
-  {
-   "url": "wss://tungtung.best/wisp/",
-   "up": 1,
-   "version": "1",
-   "buffer": 127,
-   "latency_ms": 336,
-   "tcp": 1,
-   "udp": 0,
-   "dns_clean": 1,
-   "throttled": 0,
-   "error": null,
-   "history": [
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1
-   ],
-   "site": {
-    "site": "cuberealm.io",
-    "ok": 0,
-    "code": null,
-    "ms": null,
-    "title": null,
-    "error": "ClientConnectionResetError: Cannot write to closing transport"
-   },
-   "last_up": "2026-12-08 01:56"
-  },
-  {
-   "url": "wss://wisp.baby/",
-   "up": 1,
-   "version": "1",
-   "buffer": 1024,
-   "latency_ms": 170,
-   "tcp": 1,
-   "udp": 1,
-   "dns_clean": 1,
-   "throttled": 0,
-   "error": null,
-   "history": [
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1
-   ],
-   "site": {
-    "site": "cuberealm.io",
-    "ok": 1,
-    "code": 200,
-    "ms": 183,
-    "title": "CubeRealm.io",
-    "error": null
-   },
    "last_up": "2026-12-08 01:56"
   },
   {
@@ -1118,7 +1143,7 @@
    "up": 1,
    "version": "1",
    "buffer": 1048576,
-   "latency_ms": 148,
+   "latency_ms": 36,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -1135,24 +1160,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 134,
+    "ms": 555,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://app-dry-waterfall-5636.fly.dev/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 208,
+   "latency_ms": 91,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -1169,24 +1195,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 233,
+    "ms": 462,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://superuser-wisp.wasmer.app/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 1112,
+   "latency_ms": 1023,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -1203,24 +1230,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 114,
+    "ms": 211,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://bare-server.fly.dev/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 187,
+   "latency_ms": 121,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -1237,30 +1265,32 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 402,
+    "ms": 212,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://lunaron.top/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 1024,
-   "latency_ms": 203,
+   "latency_ms": 35,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
    "throttled": 0,
    "error": null,
    "history": [
+    1,
     1,
     1,
     1,
@@ -1277,24 +1307,25 @@
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 134,
+    "ms": 302,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://myproxy-zeta.vercel.app/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 127,
-   "latency_ms": 886,
+   "latency_ms": 869,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
    "throttled": 0,
    "error": null,
    "history": [
+    1,
     1,
     1,
     1,
@@ -1315,7 +1346,7 @@
     "title": null,
     "error": "ClientConnectionResetError: Cannot write to closing transport"
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://inkmath.adijaya.id/wisp/",
@@ -1329,6 +1360,7 @@
    "throttled": null,
    "error": "WSServerHandshakeError",
    "history": [
+    0,
     0,
     0,
     0,
@@ -1366,6 +1398,7 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "site": null,
@@ -1376,7 +1409,7 @@
    "up": 1,
    "version": "1",
    "buffer": 1048576,
-   "latency_ms": 238,
+   "latency_ms": 96,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -1393,24 +1426,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 564,
+    "ms": 966,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://216.128.143.160/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 46,
+   "latency_ms": 114,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -1427,24 +1461,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 1202,
+    "ms": 391,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://bubberwisp.wasmer.app/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 1498,
+   "latency_ms": 3038,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -1461,24 +1496,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 125,
+    "ms": 612,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://55gms.com/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 265,
+   "latency_ms": 838,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -1495,24 +1531,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 480,
+    "ms": 1337,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://tinf0il.site/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 141,
+   "latency_ms": 41,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -1529,17 +1566,18 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 161,
+    "ms": 226,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://t9os.space/wisp-vps/",
@@ -1563,6 +1601,7 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "site": null,
@@ -1573,7 +1612,7 @@
    "up": 1,
    "version": "1",
    "buffer": 65536,
-   "latency_ms": 215,
+   "latency_ms": 716,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -1590,24 +1629,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 238,
+    "ms": 571,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://holywisp.fracit.al/",
    "up": 1,
    "version": "1",
    "buffer": 1024,
-   "latency_ms": 2520,
+   "latency_ms": 87,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -1626,17 +1666,18 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 132,
+    "ms": 115,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://t9os.space/wisp-mullvad/",
@@ -1660,6 +1701,7 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "site": null,
@@ -1670,13 +1712,14 @@
    "up": 1,
    "version": "1",
    "buffer": 127,
-   "latency_ms": 317,
+   "latency_ms": 4556,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
    "throttled": 0,
    "error": null,
    "history": [
+    1,
     1,
     1,
     1,
@@ -1697,20 +1740,21 @@
     "title": null,
     "error": "ClientConnectionResetError: Cannot write to closing transport"
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://vela-wisp.onrender.com/",
    "up": 1,
    "version": "1",
    "buffer": 127,
-   "latency_ms": 354,
+   "latency_ms": 297,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
    "throttled": 0,
    "error": null,
    "history": [
+    1,
     1,
     1,
     1,
@@ -1727,18 +1771,18 @@
     "site": "cuberealm.io",
     "ok": 0,
     "code": null,
-    "ms": 10079,
+    "ms": 93,
     "title": null,
     "error": "timeout"
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://explorer.athom.lol/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 413,
+   "latency_ms": 414,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -1755,24 +1799,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 883,
+    "ms": 620,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://bestspark.org/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 277,
+   "latency_ms": 583,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -1789,17 +1834,18 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 763,
+    "ms": 1043,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://luna.loan/wisp/",
@@ -1823,6 +1869,7 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "site": null,
@@ -1833,7 +1880,7 @@
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 284,
+   "latency_ms": 346,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -1850,24 +1897,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 377,
+    "ms": 631,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://shasta-dtg.pages.dev/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 609,
+   "latency_ms": 429,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -1884,29 +1932,30 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 477,
+    "ms": 439,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://prox.t4ctica1yt.workers.dev/wisp/",
-   "up": 1,
-   "version": "1",
-   "buffer": 128,
-   "latency_ms": 201,
-   "tcp": 1,
-   "udp": 1,
-   "dns_clean": 1,
-   "throttled": 0,
-   "error": null,
+   "up": 0,
+   "version": null,
+   "buffer": null,
+   "latency_ms": null,
+   "tcp": null,
+   "udp": null,
+   "dns_clean": null,
+   "throttled": null,
+   "error": "WSServerHandshakeError",
    "history": [
     0,
     0,
@@ -1918,16 +1967,10 @@
     1,
     0,
     1,
-    1
+    1,
+    0
    ],
-   "site": {
-    "site": "cuberealm.io",
-    "ok": 1,
-    "code": 200,
-    "ms": 429,
-    "title": "CubeRealm.io",
-    "error": null
-   },
+   "site": null,
    "last_up": "2026-12-08 01:56"
   },
   {
@@ -1935,7 +1978,7 @@
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 273,
+   "latency_ms": 366,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -1952,24 +1995,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 319,
+    "ms": 391,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://edushasta.lol/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 613,
+   "latency_ms": 716,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -1986,17 +2030,18 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 411,
+    "ms": 599,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://shasta-lite.vercel.app/wisp/",
@@ -2020,6 +2065,7 @@
     1,
     1,
     1,
+    0,
     0
    ],
    "site": null,
@@ -2030,7 +2076,7 @@
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 866,
+   "latency_ms": 269,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -2047,17 +2093,18 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 1369,
+    "ms": 1279,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://api.zaka13.com/api/",
@@ -2075,6 +2122,7 @@
     0,
     0,
     1,
+    0,
     0,
     0,
     0,
@@ -2108,6 +2156,7 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "site": null,
@@ -2135,6 +2184,7 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "site": null,
@@ -2152,6 +2202,7 @@
    "throttled": null,
    "error": "WSServerHandshakeError",
    "history": [
+    0,
     0,
     0,
     0,
@@ -2189,6 +2240,7 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "site": null,
@@ -2210,6 +2262,7 @@
     0,
     0,
     1,
+    0,
     0,
     0,
     0,
@@ -2243,6 +2296,7 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "site": null,
@@ -2264,6 +2318,7 @@
     0,
     0,
     1,
+    0,
     0,
     0,
     0,
@@ -2297,6 +2352,7 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "site": null,
@@ -2307,7 +2363,7 @@
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 248,
+   "latency_ms": 270,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -2326,24 +2382,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 264,
+    "ms": 367,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://wisp.mercurywork.shop/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 255,
+   "latency_ms": 886,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -2362,17 +2419,18 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 277,
+    "ms": 830,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://turbo.overcookedchicken.org/wisp/",
@@ -2386,6 +2444,7 @@
    "throttled": null,
    "error": "WSServerHandshakeError",
    "history": [
+    0,
     0,
     0,
     0,
@@ -2425,6 +2484,7 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "site": null,
@@ -2435,13 +2495,14 @@
    "up": 1,
    "version": "1",
    "buffer": 127,
-   "latency_ms": 637,
+   "latency_ms": 371,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
    "throttled": 0,
    "error": null,
    "history": [
+    1,
     1,
     1,
     1,
@@ -2463,14 +2524,14 @@
     "title": null,
     "error": "ClientConnectionResetError: Cannot write to closing transport"
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://pgis-wisp.joytree.site/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 393,
+   "latency_ms": 517,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -2489,24 +2550,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 540,
+    "ms": 669,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://mizumath.com/warp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 112,
+   "latency_ms": 95,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 0,
@@ -2525,24 +2587,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 117,
+    "ms": 452,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://redproxy.org/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 512,
-   "latency_ms": 324,
+   "latency_ms": 315,
    "tcp": 0,
    "udp": 0,
    "dns_clean": 1,
@@ -2561,30 +2624,106 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 0,
     "code": null,
-    "ms": 195,
+    "ms": 303,
     "title": null,
     "error": "network error"
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://bananadogstore.com/socket/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 227,
+   "latency_ms": 290,
+   "tcp": 1,
+   "udp": 0,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "site": {
+    "site": "cuberealm.io",
+    "ok": 1,
+    "code": 200,
+    "ms": 449,
+    "title": "CubeRealm.io",
+    "error": null
+   },
+   "last_up": "2026-12-08 18:14"
+  },
+  {
+   "url": "wss://aplusmartialarts-templehills.com/socket/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 327,
    "tcp": 0,
    "udp": 0,
    "dns_clean": 0,
    "throttled": 0,
    "error": null,
    "history": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "site": {
+    "site": "cuberealm.io",
+    "ok": 0,
+    "code": null,
+    "ms": 15015,
+    "title": null,
+    "error": "timeout"
+   },
+   "last_up": "2026-12-08 18:14"
+  },
+  {
+   "url": "wss://restorecounselingcenter.org/socket/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 675,
+   "tcp": 0,
+   "udp": 0,
+   "dns_clean": 0,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1,
     1,
     1,
     1,
@@ -2607,86 +2746,14 @@
     "title": null,
     "error": "timeout"
    },
-   "last_up": "2026-12-08 01:56"
-  },
-  {
-   "url": "wss://aplusmartialarts-templehills.com/socket/",
-   "up": 1,
-   "version": "1",
-   "buffer": 128,
-   "latency_ms": 268,
-   "tcp": 1,
-   "udp": 0,
-   "dns_clean": 1,
-   "throttled": 0,
-   "error": null,
-   "history": [
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1
-   ],
-   "site": {
-    "site": "cuberealm.io",
-    "ok": 1,
-    "code": 200,
-    "ms": 389,
-    "title": "CubeRealm.io",
-    "error": null
-   },
-   "last_up": "2026-12-08 01:56"
-  },
-  {
-   "url": "wss://restorecounselingcenter.org/socket/",
-   "up": 1,
-   "version": "1",
-   "buffer": 128,
-   "latency_ms": 447,
-   "tcp": 0,
-   "udp": 0,
-   "dns_clean": 0,
-   "throttled": 0,
-   "error": null,
-   "history": [
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1
-   ],
-   "site": {
-    "site": "cuberealm.io",
-    "ok": 0,
-    "code": null,
-    "ms": 15000,
-    "title": null,
-    "error": "timeout"
-   },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://learn.southpadreislandkiteboarding.com/wi/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 388,
+   "latency_ms": 401,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -2705,24 +2772,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 347,
+    "ms": 453,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://shop.kristenblackburnvolleyballcamps.com/wi/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 388,
+   "latency_ms": 239,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -2741,24 +2809,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 347,
+    "ms": 247,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://girlspreples.org/wi/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 265,
+   "latency_ms": 297,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -2777,24 +2846,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 233,
+    "ms": 303,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://api.scvmath.org/wi/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 274,
+   "latency_ms": 887,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -2813,24 +2883,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 359,
+    "ms": 646,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://boxcasa.net/wi/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 327,
+   "latency_ms": 369,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -2849,24 +2920,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 208,
+    "ms": 377,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://phosphur.etcherfx.dev/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 376,
+   "latency_ms": 295,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -2883,24 +2955,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 741,
+    "ms": 665,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://actingoutdoor.com/socket/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 246,
+   "latency_ms": 275,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -2917,24 +2990,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 179,
+    "ms": 848,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://northstar-proxy.vercel.app/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 945,
+   "latency_ms": 1054,
    "tcp": 0,
    "udp": 0,
    "dns_clean": 1,
@@ -2951,24 +3025,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 184,
+    "ms": 351,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://scramjet-template.vercel.app/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 1038,
+   "latency_ms": 109,
    "tcp": 0,
    "udp": 0,
    "dns_clean": 1,
@@ -2985,24 +3060,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 189,
+    "ms": 239,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://studyworkandmore.uk/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 201,
+   "latency_ms": 188,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -3019,24 +3095,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 184,
+    "ms": 382,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://invisiproxy.com/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 315,
+   "latency_ms": 213,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -3053,24 +3130,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 438,
+    "ms": 289,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://holyunblocker.org/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 455,
+   "latency_ms": 317,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -3087,30 +3165,32 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 263,
+    "ms": 248,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://wisp.hiwa1do.workers.dev/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 179,
+   "latency_ms": 392,
    "tcp": 0,
    "udp": 0,
    "dns_clean": 1,
    "throttled": 0,
    "error": null,
    "history": [
+    1,
     1,
     1,
     1,
@@ -3127,18 +3207,18 @@
     "site": "cuberealm.io",
     "ok": 0,
     "code": null,
-    "ms": 106,
+    "ms": 79,
     "title": null,
     "error": "unreachable"
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://hf5948e.eclipsecastello.net/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 138,
+   "latency_ms": 89,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -3155,24 +3235,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 99,
+    "ms": 1189,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://whatthesigmund.govt.hu/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 242,
+   "latency_ms": 219,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -3189,24 +3270,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 112,
+    "ms": 201,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://h6b9916.crazyboulder.org/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 190,
+   "latency_ms": 186,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -3223,24 +3305,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 136,
+    "ms": 370,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://cdn.dbihm.com/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 286,
+   "latency_ms": 63,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -3257,24 +3340,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 95,
+    "ms": 526,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://cdn.xn--4k0b710b2to.xyz/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 195,
+   "latency_ms": 145,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -3291,24 +3375,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 111,
+    "ms": 480,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://nathanshadow.govt.hu/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 311,
+   "latency_ms": 357,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -3325,24 +3410,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 469,
+    "ms": 147,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://hf37beb.gsemma.com/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 149,
+   "latency_ms": 97,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -3359,24 +3445,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 100,
+    "ms": 235,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://h9bd871.govt.hu/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 232,
+   "latency_ms": 170,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -3393,24 +3480,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 109,
+    "ms": 199,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://solra.govt.hu/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 244,
+   "latency_ms": 268,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -3427,24 +3515,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 310,
+    "ms": 686,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://auroa.govt.hu/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 327,
+   "latency_ms": 420,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -3461,24 +3550,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 689,
+    "ms": 467,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://styhb.govt.hu/sync/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 525,
+   "latency_ms": 429,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -3495,24 +3585,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 372,
+    "ms": 554,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://nativegames.net/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 207,
+   "latency_ms": 218,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -3529,24 +3620,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 261,
+    "ms": 356,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://civil.quartinal.me/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 330,
+   "latency_ms": 340,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -3563,24 +3655,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 448,
+    "ms": 491,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   },
   {
    "url": "wss://classroom.the-game-vault.men/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 500,
+   "latency_ms": 1182,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -3597,17 +3690,18 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 300,
+    "ms": 655,
     "title": "CubeRealm.io",
     "error": null
    },
-   "last_up": "2026-12-08 01:56"
+   "last_up": "2026-12-08 18:14"
   }
  ]
 }

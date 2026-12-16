@@ -1,12 +1,12 @@
 {
- "checked_at": "2026-12-16 05:55 UTC",
+ "checked_at": "2026-12-16 17:09 UTC",
  "servers": [
   {
    "url": "wss://dify.mystudy.lol/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 809,
+   "latency_ms": 732,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -34,24 +34,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 927,
+    "ms": 985,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://arsenic.smartfoloo.space/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 217,
+   "latency_ms": 239,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -81,24 +82,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 351,
+    "ms": 337,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://tokyo.new-updates.info/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 413,
+   "latency_ms": 546,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -128,24 +130,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 418,
+    "ms": 633,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://olive-fun.com/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 254,
+   "latency_ms": 214,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 0,
@@ -175,24 +178,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 535,
+    "ms": 426,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://ao.soccer/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 396,
+   "latency_ms": 835,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 0,
@@ -222,24 +226,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 490,
+    "ms": 837,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://endiseducation.org/c30fd5cb2e2c74/",
    "up": 1,
    "version": "1",
    "buffer": 1024,
-   "latency_ms": 308,
+   "latency_ms": 219,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -269,30 +274,32 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 310,
+    "ms": 991,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://mizumath.com/wispr/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 322,
-   "tcp": 1,
+   "latency_ms": 358,
+   "tcp": 0,
    "udp": 1,
    "dns_clean": 0,
    "throttled": 0,
    "error": null,
    "history": [
+    1,
     1,
     1,
     1,
@@ -322,24 +329,25 @@
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 430,
+    "ms": 10424,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://mizumath.com/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 323,
-   "tcp": 1,
+   "latency_ms": 360,
+   "tcp": 0,
    "udp": 1,
    "dns_clean": 0,
    "throttled": 0,
    "error": null,
    "history": [
+    1,
     1,
     1,
     1,
@@ -369,18 +377,18 @@
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 441,
+    "ms": 10437,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://definitelyscience.com/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 267,
+   "latency_ms": 288,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -409,24 +417,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 324,
+    "ms": 782,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://mages.io/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 321,
+   "latency_ms": 269,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -455,24 +464,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 465,
+    "ms": 470,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://lichology.com/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 317,
+   "latency_ms": 254,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -501,17 +511,18 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 324,
+    "ms": 392,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://motor-cycle-part.org/wisp/",
@@ -547,6 +558,7 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "site": null,
@@ -557,7 +569,7 @@
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 474,
+   "latency_ms": 379,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -586,24 +598,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 492,
+    "ms": 686,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://anura.pro/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 143,
+   "latency_ms": 177,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -632,24 +645,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 210,
+    "ms": 245,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://wisp.mercurywork.shop/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 110,
+   "latency_ms": 176,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -679,24 +693,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 210,
+    "ms": 268,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://daydreamx.pro/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 1024,
-   "latency_ms": 289,
+   "latency_ms": 242,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -725,24 +740,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 2559,
+    "ms": 11681,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://gointospace.app/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 1024,
-   "latency_ms": 271,
+   "latency_ms": 234,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -771,24 +787,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 459,
+    "ms": 399,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://truffled.lol/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 65536,
-   "latency_ms": 250,
+   "latency_ms": 217,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -817,24 +834,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 459,
+    "ms": 841,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://wisp.freewisp.org/",
    "up": 1,
    "version": "1",
    "buffer": 2097152,
-   "latency_ms": 225,
+   "latency_ms": 279,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -863,24 +881,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 165,
+    "ms": 219,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://hyprproxy.lrga.space/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 188,
+   "latency_ms": 233,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 0,
@@ -909,17 +928,18 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 445,
+    "ms": 419,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://fern.best/wisp/",
@@ -955,6 +975,7 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "site": null,
@@ -965,7 +986,7 @@
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 324,
+   "latency_ms": 371,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -994,17 +1015,18 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 873,
+    "ms": 962,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://phantom.lol/wisp/",
@@ -1040,6 +1062,7 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "site": null,
@@ -1050,7 +1073,7 @@
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 196,
+   "latency_ms": 302,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 0,
@@ -1079,24 +1102,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 358,
+    "ms": 229,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://wisp.webmc.fun/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 261,
+   "latency_ms": 227,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -1125,24 +1149,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 332,
+    "ms": 445,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://wisp.webmc.fun/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 263,
+   "latency_ms": 429,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -1150,97 +1175,6 @@
    "error": null,
    "history": [
     1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1
-   ],
-   "site": {
-    "site": "cuberealm.io",
-    "ok": 1,
-    "code": 200,
-    "ms": 321,
-    "title": "CubeRealm.io - Play Free Online Block Games!",
-    "error": null
-   },
-   "last_up": "2026-12-16 05:55"
-  },
-  {
-   "url": "wss://shadow-3.swanndvr.net/wisp/",
-   "up": 1,
-   "version": "1",
-   "buffer": 128,
-   "latency_ms": 360,
-   "tcp": 1,
-   "udp": 0,
-   "dns_clean": 1,
-   "throttled": 0,
-   "error": null,
-   "history": [
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1
-   ],
-   "site": {
-    "site": "cuberealm.io",
-    "ok": 1,
-    "code": 200,
-    "ms": 413,
-    "title": "CubeRealm.io - Play Free Online Block Games!",
-    "error": null
-   },
-   "last_up": "2026-12-16 05:55"
-  },
-  {
-   "url": "wss://shadow.curesoutpost.com/wisp/",
-   "up": 1,
-   "version": "1",
-   "buffer": 128,
-   "latency_ms": 245,
-   "tcp": 1,
-   "udp": 0,
-   "dns_clean": 1,
-   "throttled": 0,
-   "error": null,
-   "history": [
     1,
     1,
     1,
@@ -1273,14 +1207,108 @@
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
+  },
+  {
+   "url": "wss://shadow-3.swanndvr.net/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 634,
+   "tcp": 1,
+   "udp": 0,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "site": {
+    "site": "cuberealm.io",
+    "ok": 1,
+    "code": 200,
+    "ms": 382,
+    "title": "CubeRealm.io - Play Free Online Block Games!",
+    "error": null
+   },
+   "last_up": "2026-12-16 17:09"
+  },
+  {
+   "url": "wss://shadow.curesoutpost.com/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 250,
+   "tcp": 1,
+   "udp": 0,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "site": {
+    "site": "cuberealm.io",
+    "ok": 1,
+    "code": 200,
+    "ms": 456,
+    "title": "CubeRealm.io - Play Free Online Block Games!",
+    "error": null
+   },
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://pgis-wisp.joytree.site/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 2907,
+   "latency_ms": 647,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -1309,24 +1337,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 907,
+    "ms": 875,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://petezahgames.com/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 403,
+   "latency_ms": 435,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -1355,30 +1384,32 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 561,
+    "ms": 575,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://tungtung.best/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 127,
-   "latency_ms": 189,
-   "tcp": 1,
+   "latency_ms": 356,
+   "tcp": 0,
    "udp": 0,
    "dns_clean": 1,
    "throttled": 0,
    "error": null,
    "history": [
+    1,
     1,
     1,
     1,
@@ -1411,14 +1442,14 @@
     "title": null,
     "error": "ClientConnectionResetError: Cannot write to closing transport"
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://wisp.baby/",
    "up": 1,
    "version": "1",
    "buffer": 1024,
-   "latency_ms": 286,
+   "latency_ms": 314,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -1446,24 +1477,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 329,
+    "ms": 442,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://terbiumon.top/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 1048576,
-   "latency_ms": 301,
+   "latency_ms": 229,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -1491,24 +1523,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 299,
+    "ms": 430,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://app-dry-waterfall-5636.fly.dev/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 202,
+   "latency_ms": 237,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -1536,24 +1569,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 507,
+    "ms": 532,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://superuser-wisp.wasmer.app/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 1143,
+   "latency_ms": 1269,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -1581,24 +1615,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 463,
+    "ms": 387,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://bare-server.fly.dev/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 201,
+   "latency_ms": 332,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -1626,24 +1661,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 400,
+    "ms": 374,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://lunaron.top/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 1024,
-   "latency_ms": 312,
+   "latency_ms": 362,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -1671,30 +1707,32 @@
     0,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 436,
+    "ms": 448,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://myproxy-zeta.vercel.app/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 127,
-   "latency_ms": 260,
+   "latency_ms": 468,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
    "throttled": 0,
    "error": null,
    "history": [
+    1,
     1,
     1,
     1,
@@ -1726,7 +1764,7 @@
     "title": null,
     "error": "ClientConnectionResetError: Cannot write to closing transport"
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://inkmath.adijaya.id/wisp/",
@@ -1740,6 +1778,7 @@
    "throttled": null,
    "error": "WSServerHandshakeError",
    "history": [
+    0,
     0,
     0,
     0,
@@ -1799,6 +1838,7 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "site": null,
@@ -1809,7 +1849,7 @@
    "up": 1,
    "version": "1",
    "buffer": 1048576,
-   "latency_ms": 171,
+   "latency_ms": 184,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -1837,24 +1877,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 851,
+    "ms": 1121,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://216.128.143.160/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 186,
+   "latency_ms": 89,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -1882,24 +1923,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 395,
+    "ms": 317,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://bubberwisp.wasmer.app/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 278,
+   "latency_ms": 1181,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -1927,24 +1969,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 470,
+    "ms": 404,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://55gms.com/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 246,
+   "latency_ms": 250,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -1972,24 +2015,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 465,
+    "ms": 2165,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://tinf0il.site/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 259,
+   "latency_ms": 200,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -2017,17 +2061,18 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 461,
+    "ms": 346,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://t9os.space/wisp-vps/",
@@ -2062,6 +2107,7 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "site": null,
@@ -2072,7 +2118,7 @@
    "up": 1,
    "version": "1",
    "buffer": 65536,
-   "latency_ms": 276,
+   "latency_ms": 319,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -2100,24 +2146,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 422,
+    "ms": 514,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://holywisp.fracit.al/",
    "up": 1,
    "version": "1",
    "buffer": 1024,
-   "latency_ms": 266,
+   "latency_ms": 224,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -2147,17 +2194,18 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 294,
+    "ms": 238,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://t9os.space/wisp-mullvad/",
@@ -2192,6 +2240,7 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "site": null,
@@ -2202,13 +2251,14 @@
    "up": 1,
    "version": "1",
    "buffer": 127,
-   "latency_ms": 4362,
+   "latency_ms": 4237,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
    "throttled": 0,
    "error": null,
    "history": [
+    1,
     1,
     1,
     1,
@@ -2240,20 +2290,21 @@
     "title": null,
     "error": "ClientConnectionResetError: Cannot write to closing transport"
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://vela-wisp.onrender.com/",
    "up": 1,
    "version": "1",
    "buffer": 127,
-   "latency_ms": 82,
+   "latency_ms": 228,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
    "throttled": 0,
    "error": null,
    "history": [
+    1,
     1,
     1,
     1,
@@ -2281,18 +2332,18 @@
     "site": "cuberealm.io",
     "ok": 0,
     "code": null,
-    "ms": 22,
+    "ms": 10046,
     "title": null,
     "error": "timeout"
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://explorer.athom.lol/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 526,
+   "latency_ms": 447,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -2320,24 +2371,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 1076,
+    "ms": 821,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://bestspark.org/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 173,
+   "latency_ms": 143,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -2365,17 +2417,18 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 389,
+    "ms": 378,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://luna.loan/wisp/",
@@ -2410,6 +2463,7 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "site": null,
@@ -2420,7 +2474,7 @@
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 161,
+   "latency_ms": 219,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -2448,24 +2502,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 327,
+    "ms": 393,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://shasta-dtg.pages.dev/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 660,
+   "latency_ms": 912,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -2493,29 +2548,30 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 889,
+    "ms": 885,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://prox.t4ctica1yt.workers.dev/wisp/",
-   "up": 1,
-   "version": "1",
-   "buffer": 128,
-   "latency_ms": 207,
-   "tcp": 1,
-   "udp": 1,
-   "dns_clean": 1,
-   "throttled": 0,
-   "error": null,
+   "up": 0,
+   "version": null,
+   "buffer": null,
+   "latency_ms": null,
+   "tcp": null,
+   "udp": null,
+   "dns_clean": null,
+   "throttled": null,
+   "error": "WSServerHandshakeError",
    "history": [
     0,
     0,
@@ -2538,16 +2594,10 @@
     1,
     1,
     1,
-    1
+    1,
+    0
    ],
-   "site": {
-    "site": "cuberealm.io",
-    "ok": 1,
-    "code": 200,
-    "ms": 198,
-    "title": "CubeRealm.io - Play Free Online Block Games!",
-    "error": null
-   },
+   "site": null,
    "last_up": "2026-12-16 05:55"
   },
   {
@@ -2555,13 +2605,14 @@
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 325,
+   "latency_ms": 387,
    "tcp": 1,
    "udp": 1,
-   "dns_clean": 1,
+   "dns_clean": 0,
    "throttled": 0,
    "error": null,
    "history": [
+    1,
     1,
     1,
     1,
@@ -2589,18 +2640,18 @@
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 580,
+    "ms": 575,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://edushasta.lol/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 676,
+   "latency_ms": 707,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -2628,17 +2679,18 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 922,
+    "ms": 584,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://shasta-lite.vercel.app/wisp/",
@@ -2673,6 +2725,7 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "site": null,
@@ -2683,7 +2736,7 @@
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 313,
+   "latency_ms": 625,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -2711,17 +2764,18 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 1044,
+    "ms": 1002,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://api.zaka13.com/api/",
@@ -2739,6 +2793,7 @@
     0,
     0,
     1,
+    0,
     0,
     0,
     0,
@@ -2794,6 +2849,7 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "site": null,
@@ -2801,15 +2857,15 @@
   },
   {
    "url": "wss://zakaon.top/api/",
-   "up": 0,
-   "version": null,
-   "buffer": null,
-   "latency_ms": null,
-   "tcp": null,
-   "udp": null,
-   "dns_clean": null,
-   "throttled": null,
-   "error": "ServerDisconnectedError",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 212,
+   "tcp": 1,
+   "udp": 1,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
    "history": [
     0,
     0,
@@ -2832,22 +2888,30 @@
     1,
     0,
     1,
-    0
+    0,
+    1
    ],
-   "site": null,
-   "last_up": "2026-12-15 10:01"
+   "site": {
+    "site": "cuberealm.io",
+    "ok": 1,
+    "code": 200,
+    "ms": 474,
+    "title": "CubeRealm.io - Play Free Online Block Games!",
+    "error": null
+   },
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://itcode.vip/api/",
-   "up": 0,
-   "version": null,
-   "buffer": null,
-   "latency_ms": null,
-   "tcp": null,
-   "udp": null,
-   "dns_clean": null,
-   "throttled": null,
-   "error": "WSServerHandshakeError",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 496,
+   "tcp": 1,
+   "udp": 1,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
    "history": [
     0,
     0,
@@ -2870,22 +2934,30 @@
     1,
     0,
     1,
-    0
+    0,
+    1
    ],
-   "site": null,
-   "last_up": "2026-12-15 10:01"
+   "site": {
+    "site": "cuberealm.io",
+    "ok": 1,
+    "code": 200,
+    "ms": 467,
+    "title": "CubeRealm.io - Play Free Online Block Games!",
+    "error": null
+   },
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://itcode.fyi/api/",
-   "up": 0,
-   "version": null,
-   "buffer": null,
-   "latency_ms": null,
-   "tcp": null,
-   "udp": null,
-   "dns_clean": null,
-   "throttled": null,
-   "error": "WSServerHandshakeError",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 276,
+   "tcp": 1,
+   "udp": 1,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
    "history": [
     0,
     0,
@@ -2908,10 +2980,18 @@
     1,
     0,
     1,
-    0
+    0,
+    1
    ],
-   "site": null,
-   "last_up": "2026-12-15 10:01"
+   "site": {
+    "site": "cuberealm.io",
+    "ok": 1,
+    "code": 200,
+    "ms": 373,
+    "title": "CubeRealm.io - Play Free Online Block Games!",
+    "error": null
+   },
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://zaka.indevs.in/api/",
@@ -2929,6 +3009,7 @@
     0,
     0,
     1,
+    0,
     0,
     0,
     0,
@@ -2984,6 +3065,7 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "site": null,
@@ -3005,6 +3087,7 @@
     0,
     0,
     1,
+    0,
     0,
     0,
     0,
@@ -3060,6 +3143,7 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "site": null,
@@ -3070,7 +3154,7 @@
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 116,
+   "latency_ms": 133,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -3100,24 +3184,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 184,
+    "ms": 230,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://wisp.mercurywork.shop/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 93,
+   "latency_ms": 141,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -3147,17 +3232,18 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 132,
+    "ms": 277,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://turbo.overcookedchicken.org/wisp/",
@@ -3171,6 +3257,7 @@
    "throttled": null,
    "error": "WSServerHandshakeError",
    "history": [
+    0,
     0,
     0,
     0,
@@ -3232,6 +3319,7 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "site": null,
@@ -3242,13 +3330,14 @@
    "up": 1,
    "version": "1",
    "buffer": 127,
-   "latency_ms": 366,
+   "latency_ms": 726,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
    "throttled": 0,
    "error": null,
    "history": [
+    1,
     1,
     1,
     1,
@@ -3281,14 +3370,14 @@
     "title": null,
     "error": "ClientConnectionResetError: Cannot write to closing transport"
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://pgis-wisp.joytree.site/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 1828,
+   "latency_ms": 515,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -3318,27 +3407,28 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 891,
+    "ms": 839,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://mizumath.com/warp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 241,
+   "latency_ms": 345,
    "tcp": 1,
    "udp": 0,
-   "dns_clean": 0,
+   "dns_clean": 1,
    "throttled": 0,
    "error": null,
    "history": [
@@ -3365,17 +3455,18 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 5495,
+    "ms": 8555,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://redproxy.org/wisp/",
@@ -3412,6 +3503,7 @@
     1,
     1,
     1,
+    0,
     0
    ],
    "site": null,
@@ -3446,6 +3538,7 @@
     1,
     1,
     1,
+    0,
     0,
     0,
     0,
@@ -3492,6 +3585,7 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "site": null,
@@ -3532,6 +3626,7 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "site": null,
@@ -3542,7 +3637,7 @@
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 381,
+   "latency_ms": 345,
    "tcp": 0,
    "udp": 0,
    "dns_clean": 0,
@@ -3572,24 +3667,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 0,
     "code": null,
-    "ms": 77,
+    "ms": 71,
     "title": null,
     "error": "blocked"
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://shop.kristenblackburnvolleyballcamps.com/wi/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 393,
+   "latency_ms": 588,
    "tcp": 0,
    "udp": 0,
    "dns_clean": 0,
@@ -3619,24 +3715,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 0,
     "code": null,
-    "ms": 88,
+    "ms": 65,
     "title": null,
     "error": "blocked"
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://girlspreples.org/wi/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 381,
+   "latency_ms": 299,
    "tcp": 0,
    "udp": 0,
    "dns_clean": 0,
@@ -3666,24 +3763,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 0,
     "code": null,
-    "ms": 89,
+    "ms": 71,
     "title": null,
     "error": "blocked"
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://api.scvmath.org/wi/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 421,
+   "latency_ms": 294,
    "tcp": 0,
    "udp": 0,
    "dns_clean": 0,
@@ -3713,24 +3811,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 0,
     "code": null,
-    "ms": 96,
+    "ms": 70,
     "title": null,
     "error": "blocked"
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://boxcasa.net/wi/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 346,
+   "latency_ms": 478,
    "tcp": 0,
    "udp": 0,
    "dns_clean": 0,
@@ -3760,24 +3859,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 0,
     "code": null,
-    "ms": 81,
+    "ms": 71,
     "title": null,
     "error": "blocked"
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://phosphur.etcherfx.dev/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 215,
+   "latency_ms": 307,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -3805,17 +3905,18 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 294,
+    "ms": 282,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://actingoutdoor.com/socket/",
@@ -3850,6 +3951,7 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "site": null,
@@ -3860,7 +3962,7 @@
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 1031,
+   "latency_ms": 1443,
    "tcp": 0,
    "udp": 0,
    "dns_clean": 1,
@@ -3888,24 +3990,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 536,
+    "ms": 1140,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://scramjet-template.vercel.app/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 1427,
+   "latency_ms": 464,
    "tcp": 0,
    "udp": 0,
    "dns_clean": 1,
@@ -3933,24 +4036,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 591,
+    "ms": 1093,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://studyworkandmore.uk/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 219,
+   "latency_ms": 209,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -3958,185 +4062,6 @@
    "error": null,
    "history": [
     1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1
-   ],
-   "site": {
-    "site": "cuberealm.io",
-    "ok": 1,
-    "code": 200,
-    "ms": 318,
-    "title": "CubeRealm.io - Play Free Online Block Games!",
-    "error": null
-   },
-   "last_up": "2026-12-16 05:55"
-  },
-  {
-   "url": "wss://invisiproxy.com/wisp/",
-   "up": 1,
-   "version": "1",
-   "buffer": 128,
-   "latency_ms": 246,
-   "tcp": 1,
-   "udp": 0,
-   "dns_clean": 1,
-   "throttled": 0,
-   "error": null,
-   "history": [
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1
-   ],
-   "site": {
-    "site": "cuberealm.io",
-    "ok": 1,
-    "code": 200,
-    "ms": 385,
-    "title": "CubeRealm.io - Play Free Online Block Games!",
-    "error": null
-   },
-   "last_up": "2026-12-16 05:55"
-  },
-  {
-   "url": "wss://holyunblocker.org/wisp/",
-   "up": 1,
-   "version": "1",
-   "buffer": 128,
-   "latency_ms": 537,
-   "tcp": 1,
-   "udp": 0,
-   "dns_clean": 1,
-   "throttled": 0,
-   "error": null,
-   "history": [
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1
-   ],
-   "site": {
-    "site": "cuberealm.io",
-    "ok": 1,
-    "code": 200,
-    "ms": 228,
-    "title": "CubeRealm.io - Play Free Online Block Games!",
-    "error": null
-   },
-   "last_up": "2026-12-16 05:55"
-  },
-  {
-   "url": "wss://wisp.hiwa1do.workers.dev/wisp/",
-   "up": 1,
-   "version": "1",
-   "buffer": 128,
-   "latency_ms": 173,
-   "tcp": 0,
-   "udp": 0,
-   "dns_clean": 1,
-   "throttled": 0,
-   "error": null,
-   "history": [
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1
-   ],
-   "site": {
-    "site": "cuberealm.io",
-    "ok": 0,
-    "code": null,
-    "ms": 26,
-    "title": null,
-    "error": "unreachable"
-   },
-   "last_up": "2026-12-16 05:55"
-  },
-  {
-   "url": "wss://hf5948e.eclipsecastello.net/wisp/",
-   "up": 1,
-   "version": "1",
-   "buffer": 128,
-   "latency_ms": 314,
-   "tcp": 1,
-   "udp": 0,
-   "dns_clean": 0,
-   "throttled": 0,
-   "error": null,
-   "history": [
     1,
     1,
     1,
@@ -4168,194 +4093,14 @@
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
-   "url": "wss://whatthesigmund.govt.hu/wisp/",
+   "url": "wss://invisiproxy.com/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 262,
-   "tcp": 1,
-   "udp": 0,
-   "dns_clean": 0,
-   "throttled": 0,
-   "error": null,
-   "history": [
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1
-   ],
-   "site": {
-    "site": "cuberealm.io",
-    "ok": 1,
-    "code": 200,
-    "ms": 530,
-    "title": "CubeRealm.io - Play Free Online Block Games!",
-    "error": null
-   },
-   "last_up": "2026-12-16 05:55"
-  },
-  {
-   "url": "wss://h6b9916.crazyboulder.org/wisp/",
-   "up": 1,
-   "version": "1",
-   "buffer": 128,
-   "latency_ms": 317,
-   "tcp": 1,
-   "udp": 0,
-   "dns_clean": 0,
-   "throttled": 0,
-   "error": null,
-   "history": [
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1
-   ],
-   "site": {
-    "site": "cuberealm.io",
-    "ok": 1,
-    "code": 200,
-    "ms": 257,
-    "title": "CubeRealm.io - Play Free Online Block Games!",
-    "error": null
-   },
-   "last_up": "2026-12-16 05:55"
-  },
-  {
-   "url": "wss://cdn.dbihm.com/wisp/",
-   "up": 1,
-   "version": "1",
-   "buffer": 128,
-   "latency_ms": 270,
-   "tcp": 1,
-   "udp": 0,
-   "dns_clean": 0,
-   "throttled": 0,
-   "error": null,
-   "history": [
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1
-   ],
-   "site": {
-    "site": "cuberealm.io",
-    "ok": 1,
-    "code": 200,
-    "ms": 509,
-    "title": "CubeRealm.io - Play Free Online Block Games!",
-    "error": null
-   },
-   "last_up": "2026-12-16 05:55"
-  },
-  {
-   "url": "wss://cdn.xn--4k0b710b2to.xyz/wisp/",
-   "up": 1,
-   "version": "1",
-   "buffer": 128,
-   "latency_ms": 305,
-   "tcp": 1,
-   "udp": 0,
-   "dns_clean": 0,
-   "throttled": 0,
-   "error": null,
-   "history": [
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1
-   ],
-   "site": {
-    "site": "cuberealm.io",
-    "ok": 1,
-    "code": 200,
-    "ms": 546,
-    "title": "CubeRealm.io - Play Free Online Block Games!",
-    "error": null
-   },
-   "last_up": "2026-12-16 05:55"
-  },
-  {
-   "url": "wss://nathanshadow.govt.hu/wisp/",
-   "up": 1,
-   "version": "1",
-   "buffer": 128,
-   "latency_ms": 247,
+   "latency_ms": 189,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -4383,17 +4128,386 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 398,
+    "ms": 278,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
+  },
+  {
+   "url": "wss://holyunblocker.org/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 341,
+   "tcp": 1,
+   "udp": 0,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "site": {
+    "site": "cuberealm.io",
+    "ok": 1,
+    "code": 200,
+    "ms": 288,
+    "title": "CubeRealm.io - Play Free Online Block Games!",
+    "error": null
+   },
+   "last_up": "2026-12-16 17:09"
+  },
+  {
+   "url": "wss://wisp.hiwa1do.workers.dev/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 120,
+   "tcp": 0,
+   "udp": 0,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "site": {
+    "site": "cuberealm.io",
+    "ok": 0,
+    "code": null,
+    "ms": 27,
+    "title": null,
+    "error": "unreachable"
+   },
+   "last_up": "2026-12-16 17:09"
+  },
+  {
+   "url": "wss://hf5948e.eclipsecastello.net/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 217,
+   "tcp": 1,
+   "udp": 0,
+   "dns_clean": 0,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "site": {
+    "site": "cuberealm.io",
+    "ok": 1,
+    "code": 200,
+    "ms": 420,
+    "title": "CubeRealm.io - Play Free Online Block Games!",
+    "error": null
+   },
+   "last_up": "2026-12-16 17:09"
+  },
+  {
+   "url": "wss://whatthesigmund.govt.hu/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 672,
+   "tcp": 1,
+   "udp": 0,
+   "dns_clean": 0,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "site": {
+    "site": "cuberealm.io",
+    "ok": 1,
+    "code": 200,
+    "ms": 518,
+    "title": "CubeRealm.io - Play Free Online Block Games!",
+    "error": null
+   },
+   "last_up": "2026-12-16 17:09"
+  },
+  {
+   "url": "wss://h6b9916.crazyboulder.org/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 240,
+   "tcp": 1,
+   "udp": 0,
+   "dns_clean": 0,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "site": {
+    "site": "cuberealm.io",
+    "ok": 1,
+    "code": 200,
+    "ms": 381,
+    "title": "CubeRealm.io - Play Free Online Block Games!",
+    "error": null
+   },
+   "last_up": "2026-12-16 17:09"
+  },
+  {
+   "url": "wss://cdn.dbihm.com/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 277,
+   "tcp": 1,
+   "udp": 0,
+   "dns_clean": 0,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "site": {
+    "site": "cuberealm.io",
+    "ok": 1,
+    "code": 200,
+    "ms": 927,
+    "title": "CubeRealm.io - Play Free Online Block Games!",
+    "error": null
+   },
+   "last_up": "2026-12-16 17:09"
+  },
+  {
+   "url": "wss://cdn.xn--4k0b710b2to.xyz/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 367,
+   "tcp": 1,
+   "udp": 0,
+   "dns_clean": 0,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "site": {
+    "site": "cuberealm.io",
+    "ok": 1,
+    "code": 200,
+    "ms": 941,
+    "title": "CubeRealm.io - Play Free Online Block Games!",
+    "error": null
+   },
+   "last_up": "2026-12-16 17:09"
+  },
+  {
+   "url": "wss://nathanshadow.govt.hu/wisp/",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 444,
+   "tcp": 1,
+   "udp": 0,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
+   "history": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "site": {
+    "site": "cuberealm.io",
+    "ok": 1,
+    "code": 200,
+    "ms": 440,
+    "title": "CubeRealm.io - Play Free Online Block Games!",
+    "error": null
+   },
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://hf37beb.gsemma.com/wisp/",
@@ -4428,6 +4542,7 @@
     1,
     1,
     1,
+    0,
     0
    ],
    "site": null,
@@ -4438,7 +4553,7 @@
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 269,
+   "latency_ms": 439,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 0,
@@ -4466,24 +4581,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 478,
+    "ms": 483,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://solra.govt.hu/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 262,
+   "latency_ms": 504,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -4511,24 +4627,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 670,
+    "ms": 1789,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://auroa.govt.hu/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 92,
+   "latency_ms": 393,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -4556,24 +4673,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 610,
+    "ms": 239,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://styhb.govt.hu/sync/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 937,
+   "latency_ms": 592,
    "tcp": 1,
    "udp": 1,
    "dns_clean": 1,
@@ -4601,24 +4719,25 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 849,
+    "ms": 783,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://nativegames.net/wisp/",
    "up": 1,
    "version": "1",
    "buffer": 128,
-   "latency_ms": 94,
+   "latency_ms": 156,
    "tcp": 1,
    "udp": 0,
    "dns_clean": 1,
@@ -4646,29 +4765,30 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "site": {
     "site": "cuberealm.io",
     "ok": 1,
     "code": 200,
-    "ms": 127,
+    "ms": 214,
     "title": "CubeRealm.io - Play Free Online Block Games!",
     "error": null
    },
-   "last_up": "2026-12-16 05:55"
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://civil.quartinal.me/wisp/",
-   "up": 0,
-   "version": null,
-   "buffer": null,
-   "latency_ms": null,
-   "tcp": null,
-   "udp": null,
-   "dns_clean": null,
-   "throttled": null,
-   "error": "ConnectionTimeoutError",
+   "up": 1,
+   "version": "1",
+   "buffer": 128,
+   "latency_ms": 235,
+   "tcp": 1,
+   "udp": 1,
+   "dns_clean": 1,
+   "throttled": 0,
+   "error": null,
    "history": [
     1,
     1,
@@ -4691,10 +4811,18 @@
     1,
     1,
     1,
-    0
+    0,
+    1
    ],
-   "site": null,
-   "last_up": "2026-12-15 10:01"
+   "site": {
+    "site": "cuberealm.io",
+    "ok": 1,
+    "code": 200,
+    "ms": 279,
+    "title": "CubeRealm.io - Play Free Online Block Games!",
+    "error": null
+   },
+   "last_up": "2026-12-16 17:09"
   },
   {
    "url": "wss://classroom.the-game-vault.men/wisp/",
@@ -4723,6 +4851,7 @@
     1,
     1,
     1,
+    0,
     0,
     0,
     0,

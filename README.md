@@ -86,100 +86,100 @@ The table is updated automatically every 6 hours by a GitHub Action (`.github/wo
 - **Loads cuberealm.io:** the server actually loads `https://cuberealm.io/` through the tunnel with real TLS (certificate checked) and returns the real CubeRealm page, not a block or filter page. The number is how long the page took. This tests the website, not the in-game connection.
 
 <!-- SERVERS:START -->
-**79 / 108 working** · UDP: 34 · DNS-clean: 61 · **load cuberealm.io: 68** · last checked 2026-12-26 21:45 UTC
+**78 / 108 working** · UDP: 34 · DNS-clean: 60 · **load cuberealm.io: 67** · last checked 2026-12-27 05:38 UTC
 
 | Server | Status | Latency | Buffer | TCP | UDP | DNS clean | Loads cuberealm.io | Uptime (7d) |
 |---|---|---|---|---|---|---|---|---|
-| `wss://216.128.143.160/wisp/` | 🟢 up | 41 ms | 128 | ✅ | ✅ | ✅ | ✅ 0.2s | 100% |
-| `wss://wisp.webmc.fun/` | 🟢 up | 84 ms | 128 | ✅ | ✅ | ✅ | ✅ 0.2s | 100% |
-| `wss://wisp.webmc.fun/wisp/` | 🟢 up | 124 ms | 128 | ✅ | ✅ | ✅ | ✅ 0.2s | 100% |
-| `wss://studyworkandmore.uk/wisp/` | 🟢 up | 127 ms | 128 | ✅ | ✅ | ✅ | ✅ 0.1s | 100% |
-| `wss://invisiproxy.com/wisp/` | 🟢 up | 134 ms | 128 | ✅ | ❌ | ✅ | ✅ 0.2s | 100% |
-| `wss://olive-fun.com/wisp/` | 🟢 up | 154 ms | 128 | ✅ | ❌ | ❌ | ✅ 0.5s | 100% |
-| `wss://gointospace.app/wisp/` | 🟢 up | 154 ms | 1024 | ✅ | ❌ | ✅ | ✅ 0.2s | 100% |
-| `wss://wisp.freewisp.org/` | 🟢 up | 155 ms | 2097152 | ✅ | ❌ | ✅ | ✅ 0.1s | 100% |
-| `wss://lrga.space/wisp/` | 🟢 up | 155 ms | 128 | ✅ | ✅ | ❌ | ✅ 0.2s | 100% |
-| `wss://hyprproxy.lrga.space/wisp/` | 🟢 up | 159 ms | 128 | ✅ | ✅ | ❌ | ✅ 0.4s | 100% |
-| `wss://tinf0il.site/wisp/` | 🟢 up | 159 ms | 128 | ✅ | ✅ | ✅ | ✅ 0.2s | 100% |
-| `wss://lunaron.top/wisp/` | 🟢 up | 169 ms | 1024 | ✅ | ❌ | ✅ | ✅ 0.2s | 100% |
-| `wss://definitelyscience.com/wisp/` | 🟢 up | 170 ms | 128 | ✅ | ❌ | ✅ | ✅ 0.2s | 100% |
-| `wss://holywisp.fracit.al/` | 🟢 up | 171 ms | 1024 | ✅ | ✅ | ✅ | ✅ 0.2s | 100% |
-| `wss://truffled.lol/wisp/` | 🟢 up | 175 ms | 65536 | ✅ | ❌ | ✅ | ✅ 0.3s | 100% |
-| `wss://petezahgames.com/wisp/` | 🟢 up | 175 ms | 128 | ✅ | ❌ | ✅ | ✅ 0.4s | 39% |
-| `wss://terbiumon.top/wisp/` | 🟢 up | 177 ms | 1048576 | ✅ | ❌ | ✅ | ✅ 0.4s | 100% |
-| `wss://lichology.com/wisp/` | 🟢 up | 185 ms | 128 | ✅ | ✅ | ✅ | ✅ 0.2s | 100% |
-| `wss://55gms.com/wisp/` | 🟢 up | 186 ms | 128 | ✅ | ❌ | ✅ | ✅ 0.4s | 100% |
-| `wss://anura.pro/wisp/` | 🟢 up | 190 ms | 128 | ✅ | ❌ | ✅ | ✅ 0.2s | 100% |
-| `wss://holyunblocker.org/wisp/` | 🟢 up | 192 ms | 128 | ✅ | ❌ | ✅ | ✅ 0.1s | 100% |
-| `wss://endiseducation.org/c30fd5cb2e2c74/` | 🟢 up | 196 ms | 1024 | ✅ | ❌ | ✅ | ✅ 0.2s | 100% |
-| `wss://h6b9916.crazyboulder.org/wisp/` | 🟢 up | 198 ms | 128 | ✅ | ❌ | ❌ | ✅ 0.4s | 100% |
-| `wss://bare-server.fly.dev/wisp/` | 🟢 up | 201 ms | 128 | ✅ | ❌ | ✅ | ✅ 0.3s | 100% |
-| `wss://hf5948e.eclipsecastello.net/wisp/` | 🟢 up | 201 ms | 128 | ✅ | ❌ | ❌ | ✅ 0.6s | 100% |
-| `wss://daydreamx.pro/wisp/` | 🟢 up | 204 ms | 1024 | ✅ | ❌ | ✅ | ✅ 0.4s | 100% |
-| `wss://arsenic.smartfoloo.space/wisp/` | 🟢 up | 207 ms | 128 | ✅ | ✅ | ✅ | ✅ 0.2s | 100% |
-| `wss://prox.t4ctica1yt.workers.dev/wisp/` | 🟢 up | 214 ms | 128 | ✅ | ✅ | ✅ | ✅ 0.2s | 79% |
-| `wss://mizumath.com/wisp/` | 🟢 up | 223 ms | 128 | ✅ | ✅ | ❌ | ✅ 0.2s | 100% |
-| `wss://itcode.vip/api/` | 🟢 up | 224 ms | 128 | ✅ | ✅ | ✅ | ✅ 0.4s | 96% |
-| `wss://wisp.mercurywork.shop/wisp/` | 🟢 up | 225 ms | 128 | ✅ | ✅ | ✅ | ✅ 0.2s | 100% |
-| `wss://mizumath.com/wispr/` | 🟢 up | 228 ms | 128 | ✅ | ✅ | ❌ | ✅ 0.3s | 100% |
-| `wss://wisp.terbiumon.top/wisp/` | 🟢 up | 229 ms | 128 | ✅ | ✅ | ✅ | ✅ 0.4s | 100% |
-| `wss://nativegames.net/wisp/` | 🟢 up | 234 ms | 128 | ✅ | ❌ | ✅ | ✅ 0.2s | 100% |
-| `wss://wisp.mercurywork.shop/` | 🟢 up | 247 ms | 128 | ✅ | ✅ | ✅ | ✅ 0.2s | 100% |
-| `wss://cdn.xn--4k0b710b2to.xyz/wisp/` | 🟢 up | 250 ms | 128 | ✅ | ❌ | ❌ | ✅ 0.2s | 100% |
-| `wss://cdn.dbihm.com/wisp/` | 🟢 up | 252 ms | 128 | ✅ | ❌ | ❌ | ✅ 0.3s | 100% |
-| `wss://bestspark.org/wisp/` | 🟢 up | 259 ms | 128 | ✅ | ❌ | ✅ | ✅ 0.5s | 100% |
-| `wss://anura.pro/` | 🟢 up | 262 ms | 128 | ✅ | ❌ | ✅ | ✅ 0.2s | 100% |
-| `wss://solra.govt.hu/wisp/` | 🟢 up | 272 ms | 128 | ✅ | ✅ | ✅ | ✅ 0.5s | 100% |
-| `wss://mages.io/wisp/` | 🟢 up | 274 ms | 128 | ✅ | ✅ | ✅ | ✅ 0.2s | 100% |
-| `wss://garbsoftball.com/wisp/` | 🟢 up | 278 ms | 65536 | ✅ | ❌ | ✅ | ✅ 0.4s | 100% |
-| `wss://wisp.chedar.dev/` | 🟢 up | 279 ms | 128 | ✅ | ✅ | ✅ | ✅ 0.3s | 89% |
-| `wss://phosphur.etcherfx.dev/wisp/` | 🟢 up | 289 ms | 128 | ✅ | ✅ | ✅ | ✅ 0.4s | 100% |
-| `wss://h9bd871.govt.hu/wisp/` | 🟢 up | 304 ms | 128 | ✅ | ❌ | ❌ | ✅ 0.6s | 100% |
-| `wss://whatthesigmund.govt.hu/wisp/` | 🟢 up | 312 ms | 128 | ✅ | ❌ | ❌ | ✅ 0.5s | 100% |
-| `wss://mizumath.com/warp/` | 🟢 up | 325 ms | 128 | ✅ | ❌ | ❌ | ✅ 0.2s | 100% |
-| `wss://hurt-agata-liventcord-api-7072e9a6.koyeb.app/` | 🟢 up | 338 ms | 128 | ✅ | ✅ | ✅ | ✅ 0.8s | 100% |
-| `wss://linuxontab-net.fly.dev/wisp/` | 🟢 up | 359 ms | 1048576 | ✅ | ✅ | ✅ | ✅ 0.3s | 100% |
-| `wss://wisp.baby/` | 🟢 up | 382 ms | 1024 | ✅ | ✅ | ✅ | ✅ 0.4s | 100% |
-| `wss://itcode.fyi/api/` | 🟢 up | 386 ms | 128 | ✅ | ✅ | ✅ | ✅ 0.4s | 96% |
-| `wss://app-dry-waterfall-5636.fly.dev/wisp/` | 🟢 up | 388 ms | 128 | ✅ | ✅ | ✅ | ✅ 0.3s | 100% |
-| `wss://styhb.govt.hu/sync/` | 🟢 up | 404 ms | 128 | ✅ | ❌ | ✅ | ✅ 0.7s | 100% |
-| `wss://auroa.govt.hu/wisp/` | 🟢 up | 405 ms | 128 | ✅ | ✅ | ✅ | ✅ 0.4s | 100% |
-| `wss://explorer.athom.lol/wisp/` | 🟢 up | 443 ms | 128 | ✅ | ✅ | ✅ | ✅ 0.7s | 100% |
-| `wss://civil.quartinal.me/wisp/` | 🟢 up | 445 ms | 128 | ✅ | ✅ | ✅ | ✅ 0.4s | 100% |
-| `wss://tokyo.new-updates.info/wisp/` | 🟢 up | 527 ms | 128 | ✅ | ✅ | ✅ | ✅ 0.7s | 100% |
-| `wss://ao.soccer/wisp/` | 🟢 up | 556 ms | 128 | ✅ | ❌ | ❌ | ✅ 0.5s | 100% |
-| `wss://shasta-dtg.pages.dev/wisp/` | 🟢 up | 604 ms | 128 | ✅ | ❌ | ✅ | ✅ 0.5s | 100% |
-| `wss://pgis-wisp.joytree.site/wisp/` | 🟢 up | 619 ms | 128 | ✅ | ✅ | ✅ | ✅ 1.7s | 100% |
-| `wss://dify.mystudy.lol/wisp/` | 🟢 up | 646 ms | 128 | ✅ | ❌ | ✅ | ✅ 0.8s | 100% |
-| `wss://browserjs-production.up.railway.app/wisp/` | 🟢 up | 646 ms | 128 | ✅ | ❌ | ✅ | ✅ 1.0s | 100% |
-| `wss://edushasta.lol/wisp/` | 🟢 up | 652 ms | 128 | ✅ | ❌ | ✅ | ✅ 0.8s | 100% |
-| `wss://northstar-proxy.vercel.app/wisp/` | 🟢 up | 1000 ms | 128 | ❌ | ❌ | ✅ | ✅ 0.4s | 100% |
-| `wss://scramjet-template.vercel.app/wisp/` | 🟢 up | 1049 ms | 128 | ❌ | ❌ | ✅ | ✅ 0.4s | 100% |
-| `wss://pgis-wisp.joytree.site/` | 🟢 up | 1328 ms | 128 | ✅ | ✅ | ✅ | ✅ 0.8s | 100% |
-| `wss://superuser-wisp.wasmer.app/` | 🟢 up | 1467 ms | 128 | ✅ | ✅ | ✅ | ✅ 0.3s | 100% |
-| `wss://bubberwisp.wasmer.app/wisp/` | 🟢 up | 1669 ms | 128 | ✅ | ✅ | ✅ | ✅ 0.4s | 100% |
-| `wss://girlspreples.org/wi/` | 🟢 up | 173 ms | 128 | ❌ | ❌ | ❌ | ❌ blocked | 100% |
-| `wss://api.scvmath.org/wi/` | 🟢 up | 192 ms | 128 | ❌ | ❌ | ❌ | ❌ blocked | 100% |
-| `wss://wisp.hiwa1do.workers.dev/wisp/` | 🟢 up | 200 ms | 128 | ❌ | ❌ | ✅ | ❌ unreachable | 100% |
-| `wss://shop.kristenblackburnvolleyballcamps.com/wi/` | 🟢 up | 205 ms | 128 | ❌ | ❌ | ❌ | ❌ blocked | 100% |
-| `wss://learn.southpadreislandkiteboarding.com/wi/` | 🟢 up | 229 ms | 128 | ❌ | ❌ | ❌ | ❌ blocked | 100% |
-| `wss://boxcasa.net/wi/` | 🟢 up | 307 ms | 128 | ❌ | ❌ | ❌ | ❌ blocked | 100% |
-| `wss://vela-wisp.onrender.com/` | 🟢 up | 331 ms | 127 | ✅ | ❌ | ✅ | ❌ timeout | 100% |
-| `wss://tungtung.best/wisp/` | 🟢 up | 461 ms | 127 | ✅ | ❌ | ✅ | ❌ ClientConnectionResetError: Cannot write to closing transport | 100% |
-| `wss://admin.proxy.hydrovolter.com/scramjet/wisp/` | 🟢 up | 656 ms | 127 | ✅ | ❌ | ✅ | ❌ ClientConnectionResetError: Cannot write to closing transport | 100% |
-| `wss://myproxy-zeta.vercel.app/wisp/` | 🟢 up | 838 ms | 127 | ✅ | ❌ | ✅ | ❌ ClientConnectionResetError: Cannot write to closing transport | 100% |
-| `wss://dev.ada-access.co.uk/wisp/` | 🟢 up | 4292 ms | 127 | ✅ | ❌ | ✅ | ❌ ClientConnectionResetError: Cannot write to closing transport | 100% |
+| `wss://linuxontab-net.fly.dev/wisp/` | 🟢 up | 65 ms | 1048576 | ✅ | ✅ | ✅ | ✅ 0.1s | 100% |
+| `wss://216.128.143.160/wisp/` | 🟢 up | 84 ms | 128 | ✅ | ✅ | ✅ | ✅ 0.3s | 100% |
+| `wss://wisp.mercurywork.shop/wisp/` | 🟢 up | 90 ms | 128 | ✅ | ✅ | ✅ | ✅ 0.1s | 100% |
+| `wss://anura.pro/wisp/` | 🟢 up | 96 ms | 128 | ✅ | ❌ | ✅ | ✅ 0.1s | 100% |
+| `wss://anura.pro/` | 🟢 up | 121 ms | 128 | ✅ | ❌ | ✅ | ✅ 0.1s | 100% |
+| `wss://wisp.mercurywork.shop/` | 🟢 up | 123 ms | 128 | ✅ | ✅ | ✅ | ✅ 0.1s | 100% |
+| `wss://phosphur.etcherfx.dev/wisp/` | 🟢 up | 129 ms | 128 | ✅ | ✅ | ✅ | ✅ 0.3s | 100% |
+| `wss://nativegames.net/wisp/` | 🟢 up | 152 ms | 128 | ✅ | ❌ | ✅ | ✅ 0.2s | 100% |
+| `wss://wisp.webmc.fun/` | 🟢 up | 165 ms | 128 | ✅ | ✅ | ✅ | ✅ 0.3s | 100% |
+| `wss://wisp.chedar.dev/` | 🟢 up | 166 ms | 128 | ✅ | ✅ | ✅ | ✅ 0.2s | 89% |
+| `wss://studyworkandmore.uk/wisp/` | 🟢 up | 172 ms | 128 | ✅ | ✅ | ✅ | ✅ 0.4s | 100% |
+| `wss://civil.quartinal.me/wisp/` | 🟢 up | 194 ms | 128 | ✅ | ✅ | ✅ | ✅ 0.3s | 100% |
+| `wss://olive-fun.com/wisp/` | 🟢 up | 205 ms | 128 | ✅ | ❌ | ❌ | ✅ 0.5s | 100% |
+| `wss://truffled.lol/wisp/` | 🟢 up | 205 ms | 65536 | ✅ | ❌ | ✅ | ✅ 0.5s | 100% |
+| `wss://tinf0il.site/wisp/` | 🟢 up | 206 ms | 128 | ✅ | ✅ | ✅ | ✅ 0.3s | 100% |
+| `wss://holywisp.fracit.al/` | 🟢 up | 209 ms | 1024 | ✅ | ✅ | ✅ | ✅ 0.4s | 100% |
+| `wss://invisiproxy.com/wisp/` | 🟢 up | 212 ms | 128 | ✅ | ❌ | ✅ | ✅ 0.3s | 100% |
+| `wss://hyprproxy.lrga.space/wisp/` | 🟢 up | 214 ms | 128 | ✅ | ✅ | ❌ | ✅ 0.3s | 100% |
+| `wss://lunaron.top/wisp/` | 🟢 up | 216 ms | 1024 | ✅ | ❌ | ✅ | ✅ 0.4s | 100% |
+| `wss://gointospace.app/wisp/` | 🟢 up | 218 ms | 1024 | ✅ | ❌ | ✅ | ✅ 0.4s | 100% |
+| `wss://bestspark.org/wisp/` | 🟢 up | 218 ms | 128 | ✅ | ❌ | ✅ | ✅ 0.3s | 100% |
+| `wss://endiseducation.org/c30fd5cb2e2c74/` | 🟢 up | 219 ms | 1024 | ✅ | ❌ | ✅ | ✅ 0.4s | 100% |
+| `wss://lrga.space/wisp/` | 🟢 up | 219 ms | 128 | ✅ | ✅ | ❌ | ✅ 0.2s | 100% |
+| `wss://app-dry-waterfall-5636.fly.dev/wisp/` | 🟢 up | 225 ms | 128 | ✅ | ✅ | ✅ | ✅ 0.5s | 100% |
+| `wss://browserjs-production.up.railway.app/wisp/` | 🟢 up | 226 ms | 128 | ✅ | ❌ | ✅ | ✅ 0.6s | 100% |
+| `wss://hf5948e.eclipsecastello.net/wisp/` | 🟢 up | 226 ms | 128 | ✅ | ❌ | ❌ | ✅ 0.4s | 100% |
+| `wss://h6b9916.crazyboulder.org/wisp/` | 🟢 up | 227 ms | 128 | ✅ | ❌ | ❌ | ✅ 0.7s | 100% |
+| `wss://lichology.com/wisp/` | 🟢 up | 232 ms | 128 | ✅ | ✅ | ✅ | ✅ 0.3s | 100% |
+| `wss://prox.t4ctica1yt.workers.dev/wisp/` | 🟢 up | 232 ms | 128 | ✅ | ✅ | ✅ | ✅ 0.1s | 79% |
+| `wss://mages.io/wisp/` | 🟢 up | 233 ms | 128 | ✅ | ✅ | ✅ | ✅ 0.3s | 100% |
+| `wss://55gms.com/wisp/` | 🟢 up | 237 ms | 128 | ✅ | ❌ | ✅ | ✅ 0.4s | 100% |
+| `wss://daydreamx.pro/wisp/` | 🟢 up | 238 ms | 1024 | ✅ | ❌ | ✅ | ✅ 0.4s | 100% |
+| `wss://arsenic.smartfoloo.space/wisp/` | 🟢 up | 241 ms | 128 | ✅ | ✅ | ✅ | ✅ 0.4s | 100% |
+| `wss://definitelyscience.com/wisp/` | 🟢 up | 244 ms | 128 | ✅ | ❌ | ✅ | ✅ 0.3s | 100% |
+| `wss://wisp.webmc.fun/wisp/` | 🟢 up | 245 ms | 128 | ✅ | ✅ | ✅ | ✅ 0.3s | 100% |
+| `wss://cdn.dbihm.com/wisp/` | 🟢 up | 249 ms | 128 | ✅ | ❌ | ❌ | ✅ 0.4s | 100% |
+| `wss://wisp.freewisp.org/` | 🟢 up | 254 ms | 2097152 | ✅ | ❌ | ✅ | ✅ 0.1s | 100% |
+| `wss://cdn.xn--4k0b710b2to.xyz/wisp/` | 🟢 up | 265 ms | 128 | ✅ | ❌ | ❌ | ✅ 0.6s | 100% |
+| `wss://garbsoftball.com/wisp/` | 🟢 up | 312 ms | 65536 | ✅ | ❌ | ✅ | ✅ 0.5s | 100% |
+| `wss://auroa.govt.hu/wisp/` | 🟢 up | 314 ms | 128 | ✅ | ✅ | ✅ | ✅ 0.3s | 100% |
+| `wss://petezahgames.com/wisp/` | 🟢 up | 325 ms | 128 | ✅ | ❌ | ✅ | ✅ 0.5s | 43% |
+| `wss://itcode.vip/api/` | 🟢 up | 337 ms | 128 | ✅ | ✅ | ✅ | ✅ 0.5s | 96% |
+| `wss://holyunblocker.org/wisp/` | 🟢 up | 342 ms | 128 | ✅ | ❌ | ✅ | ✅ 0.3s | 100% |
+| `wss://mizumath.com/warp/` | 🟢 up | 343 ms | 128 | ✅ | ❌ | ❌ | ✅ 0.2s | 100% |
+| `wss://wisp.baby/` | 🟢 up | 365 ms | 1024 | ✅ | ✅ | ✅ | ✅ 0.4s | 100% |
+| `wss://itcode.fyi/api/` | 🟢 up | 367 ms | 128 | ✅ | ✅ | ✅ | ✅ 0.5s | 96% |
+| `wss://terbiumon.top/wisp/` | 🟢 up | 393 ms | 1048576 | ✅ | ❌ | ✅ | ✅ 0.4s | 100% |
+| `wss://wisp.terbiumon.top/wisp/` | 🟢 up | 426 ms | 128 | ✅ | ✅ | ✅ | ✅ 0.4s | 100% |
+| `wss://tokyo.new-updates.info/wisp/` | 🟢 up | 446 ms | 128 | ✅ | ✅ | ✅ | ✅ 0.6s | 100% |
+| `wss://mizumath.com/wispr/` | 🟢 up | 458 ms | 128 | ✅ | ✅ | ❌ | ✅ 0.5s | 100% |
+| `wss://mizumath.com/wisp/` | 🟢 up | 460 ms | 128 | ✅ | ✅ | ❌ | ✅ 0.4s | 100% |
+| `wss://ao.soccer/wisp/` | 🟢 up | 476 ms | 128 | ✅ | ❌ | ❌ | ✅ 0.5s | 100% |
+| `wss://styhb.govt.hu/sync/` | 🟢 up | 597 ms | 128 | ✅ | ❌ | ✅ | ✅ 0.8s | 100% |
+| `wss://edushasta.lol/wisp/` | 🟢 up | 609 ms | 128 | ✅ | ❌ | ✅ | ✅ 0.8s | 100% |
+| `wss://shasta-dtg.pages.dev/wisp/` | 🟢 up | 647 ms | 128 | ✅ | ❌ | ✅ | ✅ 0.8s | 100% |
+| `wss://explorer.athom.lol/wisp/` | 🟢 up | 669 ms | 128 | ✅ | ✅ | ✅ | ✅ 0.6s | 100% |
+| `wss://hurt-agata-liventcord-api-7072e9a6.koyeb.app/` | 🟢 up | 701 ms | 128 | ✅ | ✅ | ✅ | ✅ 0.9s | 100% |
+| `wss://pgis-wisp.joytree.site/wisp/` | 🟢 up | 730 ms | 128 | ✅ | ✅ | ✅ | ✅ 1.2s | 100% |
+| `wss://dify.mystudy.lol/wisp/` | 🟢 up | 744 ms | 128 | ✅ | ❌ | ✅ | ✅ 0.9s | 100% |
+| `wss://pgis-wisp.joytree.site/` | 🟢 up | 1124 ms | 128 | ✅ | ✅ | ✅ | ✅ 1.3s | 100% |
+| `wss://northstar-proxy.vercel.app/wisp/` | 🟢 up | 1227 ms | 128 | ❌ | ❌ | ✅ | ✅ 0.3s | 100% |
+| `wss://scramjet-template.vercel.app/wisp/` | 🟢 up | 1316 ms | 128 | ❌ | ❌ | ✅ | ✅ 0.3s | 100% |
+| `wss://superuser-wisp.wasmer.app/` | 🟢 up | 1382 ms | 128 | ✅ | ✅ | ✅ | ✅ 0.4s | 100% |
+| `wss://bubberwisp.wasmer.app/wisp/` | 🟢 up | 1569 ms | 128 | ✅ | ✅ | ✅ | ✅ 0.4s | 100% |
+| `wss://solra.govt.hu/wisp/` | 🟢 up | 1902 ms | 128 | ✅ | ✅ | ✅ | ✅ 0.4s | 100% |
+| `wss://whatthesigmund.govt.hu/wisp/` | 🟢 up | 1926 ms | 128 | ✅ | ❌ | ❌ | ✅ 0.3s | 100% |
+| `wss://h9bd871.govt.hu/wisp/` | 🟢 up | 2394 ms | 128 | ✅ | ❌ | ❌ | ✅ 0.4s | 100% |
+| `wss://wisp.hiwa1do.workers.dev/wisp/` | 🟢 up | 124 ms | 128 | ❌ | ❌ | ✅ | ❌ unreachable | 100% |
+| `wss://tungtung.best/wisp/` | 🟢 up | 138 ms | 127 | ✅ | ❌ | ✅ | ❌ ClientConnectionResetError: Cannot write to closing transport | 100% |
+| `wss://vela-wisp.onrender.com/` | 🟢 up | 219 ms | 127 | ✅ | ❌ | ✅ | ❌ timeout | 100% |
+| `wss://girlspreples.org/wi/` | 🟢 up | 227 ms | 128 | ❌ | ❌ | ❌ | ❌ blocked | 100% |
+| `wss://api.scvmath.org/wi/` | 🟢 up | 281 ms | 128 | ❌ | ❌ | ❌ | ❌ blocked | 100% |
+| `wss://boxcasa.net/wi/` | 🟢 up | 309 ms | 128 | ❌ | ❌ | ❌ | ❌ blocked | 100% |
+| `wss://learn.southpadreislandkiteboarding.com/wi/` | 🟢 up | 438 ms | 128 | ❌ | ❌ | ❌ | ❌ blocked | 100% |
+| `wss://shop.kristenblackburnvolleyballcamps.com/wi/` | 🟢 up | 537 ms | 128 | ❌ | ❌ | ❌ | ❌ blocked | 100% |
+| `wss://admin.proxy.hydrovolter.com/scramjet/wisp/` | 🟢 up | 789 ms | 127 | ✅ | ❌ | ✅ | ❌ ClientConnectionResetError: Cannot write to closing transport | 100% |
+| `wss://myproxy-zeta.vercel.app/wisp/` | 🟢 up | 1077 ms | 127 | ✅ | ❌ | ✅ | ❌ ClientConnectionResetError: Cannot write to closing transport | 100% |
+| `wss://dev.ada-access.co.uk/wisp/` | 🟢 up | 4548 ms | 127 | ✅ | ❌ | ✅ | ❌ ClientConnectionResetError: Cannot write to closing transport | 100% |
 | `wss://motor-cycle-part.org/wisp/` | 🔴 down | – | – | – | – | – | – | 0% |
 | `wss://fern.best/wisp/` | 🔴 down | – | – | – | – | – | – | 0% |
 | `wss://phantom.lol/wisp/` | 🔴 down | – | – | – | – | – | – | 0% |
-| `wss://shadow-3.swanndvr.net/wisp/` | 🔴 down | – | – | – | – | – | – | 46% |
-| `wss://shadow.curesoutpost.com/wisp/` | 🔴 down | – | – | – | – | – | – | 46% |
+| `wss://shadow-3.swanndvr.net/wisp/` | 🔴 down | – | – | – | – | – | – | 43% |
+| `wss://shadow.curesoutpost.com/wisp/` | 🔴 down | – | – | – | – | – | – | 43% |
+| `wss://bare-server.fly.dev/wisp/` | 🔴 down | – | – | – | – | – | – | 96% |
 | `wss://inkmath.adijaya.id/wisp/` | 🔴 down | – | – | – | – | – | – | 0% |
 | `wss://wisp.zaka.qzz.io/wisp/` | 🔴 down | – | – | – | – | – | – | 0% |
 | `wss://t9os.space/wisp-vps/` | 🔴 down | – | – | – | – | – | – | 0% |
 | `wss://t9os.space/wisp-mullvad/` | 🔴 down | – | – | – | – | – | – | 0% |
 | `wss://luna.loan/wisp/` | 🔴 down | – | – | – | – | – | – | 0% |
-| `wss://phonehome.ws4k.net/wisp/` | 🔴 down | – | – | – | – | – | – | 57% |
+| `wss://phonehome.ws4k.net/wisp/` | 🔴 down | – | – | – | – | – | – | 54% |
 | `wss://shasta-lite.vercel.app/wisp/` | 🔴 down | – | – | – | – | – | – | 0% |
 | `wss://api.zaka13.com/api/` | 🔴 down | – | – | – | – | – | – | 4% |
 | `wss://casadipizzagallowayohio.com/api/` | 🔴 down | – | – | – | – | – | – | 4% |
@@ -195,7 +195,7 @@ The table is updated automatically every 6 hours by a GitHub Action (`.github/wo
 | `wss://aplusmartialarts-templehills.com/socket/` | 🔴 down | – | – | – | – | – | – | 0% |
 | `wss://restorecounselingcenter.org/socket/` | 🔴 down | – | – | – | – | – | – | 0% |
 | `wss://actingoutdoor.com/socket/` | 🔴 down | – | – | – | – | – | – | 0% |
-| `wss://nathanshadow.govt.hu/wisp/` | 🔴 down | – | – | – | – | – | – | 46% |
+| `wss://nathanshadow.govt.hu/wisp/` | 🔴 down | – | – | – | – | – | – | 43% |
 | `wss://hf37beb.gsemma.com/wisp/` | 🔴 down | – | – | – | – | – | – | 0% |
 | `wss://classroom.the-game-vault.men/wisp/` | 🔴 down | – | – | – | – | – | – | 0% |
 <!-- SERVERS:END -->
